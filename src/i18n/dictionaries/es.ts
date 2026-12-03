@@ -267,8 +267,9 @@ const es: Dictionary = {
       {
         key: "ai",
         name: "Coach IA",
-        price: "Mensual",
-        cadence: "suscripción",
+        price: "$9.49",
+        cadence: "/mes",
+        yearly: "o $59.99/año. Ahorra un 47%.",
         desc: "Todo lo de Gratis, más un coach que conoce tus datos. Pruébalo gratis 7 días.",
         features: ["Todo lo de Gratis", "Chat con el coach IA", "Planes con IA", "Tarjetas Workout Aura", "Avisos del coach", "Sincronización y copia en la nube"],
       },
@@ -283,7 +284,7 @@ const es: Dictionary = {
     items: [
       { q: "¿Cuándo sale RepAI?", a: "Muy pronto. RepAI terminó su fase de pruebas en Google Play y estamos puliendo los últimos detalles. Únete a la lista y serás de los primeros en saberlo." },
       { q: "¿Está en iPhone?", a: "Primero Android. La app también está hecha para iOS: elige iPhone al apuntarte y te escribiremos cuando esté lista." },
-      { q: "¿Es gratis?", a: "Sí. Todas las funciones de registro son gratis para siempre: entrenamientos, superseries, RPE, gráficas, programas, medidas corporales y exportar a CSV. Solo el Coach IA es una suscripción mensual de pago, y empieza con 7 días de prueba gratis." },
+      { q: "¿Es gratis?", a: "Sí. Todas las funciones de registro son gratis para siempre: entrenamientos, superseries, RPE, gráficas, programas, medidas corporales y exportar a CSV. Solo el Coach IA es de pago: $9.49/mes o $59.99/año, y empieza con 7 días de prueba gratis." },
       { q: "¿Necesito una cuenta?", a: "No. Puedes registrar entrenamientos sin cuenta. Solo la necesitas para las funciones de IA y la sincronización en la nube." },
       { q: "¿Qué sabe de mí el coach IA?", a: "Solo lo que registras: entrenamientos, récords, medidas y tu objetivo. Lo usa para darte consejos a tu medida. Nunca vendemos tus datos." },
       { q: "¿Cómo funciona la lista de espera?", a: "Todos reciben un puesto. Comparte tu enlace y cada amigo que se una te sube 5 puestos. Cuando abramos el acceso anticipado, empezamos por arriba." },

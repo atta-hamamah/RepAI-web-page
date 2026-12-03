@@ -39,6 +39,7 @@ export function Pricing({ t, getApp }: { t: Dictionary["pricing"]; getApp: strin
                     <span className="font-display text-5xl font-semibold tracking-tight">{p.price}</span>
                     <span className="text-sm text-faint">{p.cadence}</span>
                   </p>
+                  {"yearly" in p && <p className="mt-2 text-sm font-medium text-mint">{p.yearly}</p>}
                   <ul className="mt-6 flex-1 space-y-3">
                     {p.features.map((f) => (
                       <li key={f} className="flex items-start gap-2.5 text-sm">

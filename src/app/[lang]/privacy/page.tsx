@@ -125,7 +125,7 @@ export default async function PrivacyPage() {
           options.
         </li>
         <li>
-          <strong>Export your data:</strong> Pro users can export all sets to CSV from the App.
+          <strong>Export your data:</strong> you can export all sets to CSV from the App.
         </li>
         <li>
           <strong>Leave the waitlist, or ask for access, correction or deletion:</strong> email <a href={`mailto:${email}`}>{email}</a>.

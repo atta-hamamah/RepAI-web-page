@@ -41,12 +41,10 @@ export default async function TermsPage() {
         must be at least 13 years old (16 in the EU) to create an account.
       </p>
 
-      <h2>4. Free trial, purchases and subscriptions</h2>
+      <h2>4. Purchases and subscriptions</h2>
       <ul>
-        <li>New installs include a 14-day trial of Pro features. No payment details are needed for the trial.</li>
-        <li>
-          Pro is a one-time purchase. The AI Coach plan is a subscription that renews automatically until you cancel it in Google Play.
-        </li>
+        <li>The workout log features of the App are free. No payment details are needed to use them.</li>
+        <li>The AI Coach plan is a subscription that renews automatically until you cancel it in Google Play.</li>
         <li>
           Payments are handled by Google Play under its terms. Prices are shown in the App before you buy. Refunds follow Google Play&rsquo;s
           refund policy.

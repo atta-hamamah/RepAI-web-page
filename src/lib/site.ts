@@ -17,5 +17,5 @@ export const site = {
   convexSiteUrl: (process.env.NEXT_PUBLIC_CONVEX_SITE_URL ?? "").replace(/\/$/, ""),
   /** Hide the "join N lifters" counter until the list is at least this long. */
   minCountToShow: 100,
-  legalUpdated: "2026-11-28",
+  legalUpdated: "2026-12-03",
 };

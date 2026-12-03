@@ -59,9 +59,10 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
   };
 
   return (
-    <div ref={root} className="mt-14 grid gap-4 lg:grid-cols-12">
+    // Fixed row height on desktop so changing text (steps finishing, tab switches, longer languages) never resizes the cards.
+    <div ref={root} className="mt-14 grid gap-4 lg:h-[620px] lg:grid-cols-12">
       {/* 3D card */}
-      <div className="card relative isolate min-h-[520px] overflow-hidden lg:col-span-5 lg:min-h-[600px]">
+      <div className="card relative isolate min-h-[520px] overflow-hidden lg:col-span-5 lg:min-h-0">
         <div
           aria-hidden
           className="absolute inset-0 -z-10"
@@ -121,7 +122,7 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
       </div>
 
       {/* Steps */}
-      <div className="flex flex-col gap-2.5 lg:col-span-4" aria-live="polite">
+      <div className="flex flex-col gap-2.5 lg:col-span-4 lg:min-h-0" aria-live="polite">
         {scenario.steps.map((s, i) => {
           const state = i < done ? "done" : i === done ? "working" : "waiting";
           return (
@@ -130,7 +131,7 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
               initial={{ opacity: 0, x: 16 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: i * 0.05, duration: 0.4 }}
-              className={`flex-1 rounded-[22px] border p-4 transition-all duration-500 ${
+              className={`min-h-0 flex-1 overflow-hidden rounded-[22px] border p-4 transition-[background-color,border-color,box-shadow] duration-500 ${
                 state === "done"
                   ? "border-line bg-white/[0.035]"
                   : state === "working"
@@ -140,34 +141,32 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
-                  <p className="font-mono text-[11px] text-faint" dir="ltr">
-                    {String(i + 1).padStart(2, "0")} <span className="opacity-60">/ {String(total).padStart(2, "0")}</span>
+                  {/* The tool label shares the counter's line and only fades in, so a finished step never changes height. */}
+                  <p className="flex items-center gap-2 font-mono text-[11px] text-faint">
+                    <span dir="ltr">
+                      {String(i + 1).padStart(2, "0")} <span className="opacity-60">/ {String(total).padStart(2, "0")}</span>
+                    </span>
+                    <span
+                      dir="ltr"
+                      aria-hidden={state !== "done"}
+                      className={`flex min-w-0 items-center gap-1.5 truncate transition-opacity duration-500 ${state === "done" ? "opacity-100" : "opacity-0"}`}
+                    >
+                      <span className="size-1.5 shrink-0 rounded-full bg-mint" />
+                      {s.tool} <span className="opacity-60">· {s.time}</span>
+                    </span>
                   </p>
-                  <p className={`mt-0.5 font-medium ${state === "waiting" ? "text-muted" : "text-text"}`}>{s.title}</p>
-                  <p className={`mt-0.5 text-sm leading-snug ${state === "waiting" ? "text-faint/70" : "text-muted"}`}>{s.detail}</p>
+                  <p className={`mt-0.5 truncate font-medium ${state === "waiting" ? "text-muted" : "text-text"}`}>{s.title}</p>
+                  <p className={`mt-0.5 line-clamp-2 text-sm leading-snug ${state === "waiting" ? "text-faint/70" : "text-muted"}`}>{s.detail}</p>
                 </div>
                 <StatusChip state={state} t={t.status} />
               </div>
-              <AnimatePresence>
-                {state === "done" && (
-                  <motion.p
-                    initial={{ opacity: 0, height: 0 }}
-                    animate={{ opacity: 1, height: "auto" }}
-                    className="mt-2 flex items-center gap-1.5 font-mono text-[11px] text-faint"
-                    dir="ltr"
-                  >
-                    <span className="size-1.5 rounded-full bg-mint" />
-                    {s.tool} <span className="opacity-60">· {s.time}</span>
-                  </motion.p>
-                )}
-              </AnimatePresence>
             </motion.div>
           );
         })}
       </div>
 
       {/* Dashboard + CTA */}
-      <div className="grid gap-4 sm:grid-cols-2 lg:col-span-3 lg:grid-cols-1">
+      <div className="grid gap-4 sm:grid-cols-2 lg:col-span-3 lg:min-h-0 lg:grid-cols-1 lg:grid-rows-[auto_1fr]">
         <WeekCard t={t.dashboard} />
         <div className="relative isolate flex flex-col justify-between overflow-hidden rounded-[28px] p-6 text-[#1d0d00]">
           <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(145deg,#ffd27a_0%,#ffa94d_45%,#ff7a2e_100%)]" />

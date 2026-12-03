@@ -254,7 +254,7 @@ const fr: Dictionary = {
     eyebrow: "Tarifs",
     titleA: "Un carnet gratuit.",
     titleB: "Ne payez que le coach.",
-    trial: "Toutes les fonctions du carnet sont gratuites, sans limite de durée. Sans carte bancaire.",
+    trial: "Toutes les fonctions du carnet sont gratuites, sans limite de durée. Le Coach IA commence par 7 jours d'essai gratuit.",
     plans: [
       {
         key: "free",
@@ -269,7 +269,7 @@ const fr: Dictionary = {
         name: "Coach IA",
         price: "Mensuel",
         cadence: "abonnement",
-        desc: "Tout le Gratuit, plus un coach qui connaît vos données.",
+        desc: "Tout le Gratuit, plus un coach qui connaît vos données. 7 jours d'essai gratuit.",
         features: ["Tout le Gratuit", "Chat avec le coach IA", "Programmes IA", "Cartes Workout Aura", "Rappels du coach", "Synchro et sauvegarde cloud"],
       },
     ],
@@ -283,7 +283,7 @@ const fr: Dictionary = {
     items: [
       { q: "Quand sort RepAI ?", a: "Bientôt. RepAI a terminé sa phase de test sur Google Play et nous peaufinons les derniers détails. Rejoignez la liste pour être les premiers informés." },
       { q: "Et sur iPhone ?", a: "Android d'abord. L'appli est aussi prête pour iOS : choisissez iPhone à l'inscription et nous vous écrirons dès qu'elle sera disponible." },
-      { q: "C'est gratuit ?", a: "Oui. Toutes les fonctions du carnet sont gratuites pour toujours : séances, supersets, RPE, courbes, programmes, mensurations et export CSV. Seul le Coach IA est un abonnement mensuel payant." },
+      { q: "C'est gratuit ?", a: "Oui. Toutes les fonctions du carnet sont gratuites pour toujours : séances, supersets, RPE, courbes, programmes, mensurations et export CSV. Seul le Coach IA est un abonnement mensuel payant, avec 7 jours d'essai gratuit." },
       { q: "Faut-il un compte ?", a: "Non. Vous pouvez noter vos séances sans compte. Il n'en faut un que pour les fonctions IA et la synchro cloud." },
       { q: "Que sait le coach IA de moi ?", a: "Seulement ce que vous notez : séances, records, mensurations et objectif. Il s'en sert pour des conseils adaptés. Nous ne vendons jamais vos données." },
       { q: "Comment marche la liste d'attente ?", a: "Chacun reçoit une place. Partagez votre lien : chaque ami inscrit vous fait gagner 5 places. À l'ouverture de l'accès anticipé, on commence par le haut." },

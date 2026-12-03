@@ -46,6 +46,10 @@ export default async function TermsPage() {
         <li>The workout log features of the App are free. No payment details are needed to use them.</li>
         <li>The AI Coach plan is a subscription that renews automatically until you cancel it in Google Play.</li>
         <li>
+          New AI Coach subscribers may get a free trial, shown in the App before you subscribe. If you don&rsquo;t cancel in Google Play
+          before the trial ends, the subscription starts and you are charged. Google Play decides who is eligible for a trial.
+        </li>
+        <li>
           Payments are handled by Google Play under its terms. Prices are shown in the App before you buy. Refunds follow Google Play&rsquo;s
           refund policy.
         </li>

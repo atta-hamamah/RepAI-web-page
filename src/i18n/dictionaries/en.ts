@@ -252,7 +252,7 @@ const en = {
     eyebrow: "Pricing",
     titleA: "Free gym log.",
     titleB: "Pay only for the coach.",
-    trial: "Every logging feature is free, with no time limit. No card needed.",
+    trial: "Every logging feature is free, with no time limit. AI Coach starts with a 7-day free trial.",
     plans: [
       {
         key: "free",
@@ -267,7 +267,7 @@ const en = {
         name: "AI Coach",
         price: "Monthly",
         cadence: "subscription",
-        desc: "Everything in Free, plus a coach that knows your data.",
+        desc: "Everything in Free, plus a coach that knows your data. Try it free for 7 days.",
         features: ["Everything in Free", "AI Coach chat", "AI training plans", "Workout Aura cards", "Coach nudges", "Cloud sync and backup"],
       },
     ],
@@ -281,7 +281,7 @@ const en = {
     items: [
       { q: "When does RepAI launch?", a: "Soon. RepAI has finished its testing phase on Google Play and we're polishing the last details. Join the waitlist and you'll be the first to know." },
       { q: "Is it on iPhone?", a: "Android comes first. The app is built for iOS too, so pick iPhone when you join and we'll email you when it's ready." },
-      { q: "Is it free?", a: "Yes. Every logging feature is free forever: workouts, supersets, RPE, charts, programs, body measurements and CSV export. Only AI Coach is a paid monthly subscription." },
+      { q: "Is it free?", a: "Yes. Every logging feature is free forever: workouts, supersets, RPE, charts, programs, body measurements and CSV export. Only AI Coach is a paid monthly subscription, and it starts with a 7-day free trial." },
       { q: "Do I need an account?", a: "No. You can log workouts without one. An account is only needed for AI features and cloud sync." },
       { q: "What does the AI coach know about me?", a: "Only what you log: workouts, records, body stats and your goal. It uses that to give advice that fits you. We never sell your data." },
       { q: "How does the waitlist work?", a: "Everyone gets a spot in line. Share your link and every friend who joins moves you up 5 spots. When early access opens, we start from the top." },

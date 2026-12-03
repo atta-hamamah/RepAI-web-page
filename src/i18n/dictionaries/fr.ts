@@ -252,9 +252,9 @@ const fr: Dictionary = {
   },
   pricing: {
     eyebrow: "Tarifs",
-    titleA: "Commencez avec tout.",
+    titleA: "Commencez gratuitement.",
     titleB: "Gardez ce qu'il vous faut.",
-    trial: "Chaque installation commence par 14 jours de Pro offerts. Sans carte bancaire.",
+    trial: "Chaque installation commence par 14 jours de Pro offerts. Sans carte bancaire. Le Coach IA est un abonnement mensuel à part.",
     plans: [
       {
         key: "free",
@@ -291,7 +291,7 @@ const fr: Dictionary = {
     items: [
       { q: "Quand sort RepAI ?", a: "Bientôt. RepAI a terminé sa phase de test sur Google Play et nous peaufinons les derniers détails. Rejoignez la liste pour être les premiers informés." },
       { q: "Et sur iPhone ?", a: "Android d'abord. L'appli est aussi prête pour iOS : choisissez iPhone à l'inscription et nous vous écrirons dès qu'elle sera disponible." },
-      { q: "C'est gratuit ?", a: "Oui. Le carnet, l'historique, les courbes et les programmes sont gratuits pour toujours. Chaque installation reçoit aussi 14 jours de Pro pour tout essayer." },
+      { q: "C'est gratuit ?", a: "Oui. Le carnet, l'historique, les courbes et les programmes sont gratuits pour toujours. Chaque installation reçoit aussi 14 jours de Pro offerts. Le Coach IA ne fait pas partie de l'essai : c'est un abonnement mensuel à part." },
       { q: "Faut-il un compte ?", a: "Non. Vous pouvez noter vos séances sans compte. Il n'en faut un que pour les fonctions IA et la synchro cloud." },
       { q: "Que sait le coach IA de moi ?", a: "Seulement ce que vous notez : séances, records, mensurations et objectif. Il s'en sert pour des conseils adaptés. Nous ne vendons jamais vos données." },
       { q: "Comment marche la liste d'attente ?", a: "Chacun reçoit une place. Partagez votre lien : chaque ami inscrit vous fait gagner 5 places. À l'ouverture de l'accès anticipé, on commence par le haut." },

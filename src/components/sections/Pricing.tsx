@@ -11,8 +11,8 @@ export function Pricing({ t, getApp }: { t: Dictionary["pricing"]; getApp: strin
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading eyebrow={t.eyebrow} titleA={t.titleA} titleB={t.titleB} align="center" />
         <Reveal className="mt-8 flex justify-center">
-          <p className="flex items-center gap-2 rounded-full border border-mint/30 bg-mint/10 px-4 py-2 text-sm text-mint">
-            <Gift className="size-4" aria-hidden />
+          <p className="flex max-w-2xl items-center gap-2 rounded-2xl border border-mint/30 bg-mint/10 px-4 py-2 text-sm text-mint sm:rounded-full">
+            <Gift className="size-4 shrink-0" aria-hidden />
             {t.trial}
           </p>
         </Reveal>

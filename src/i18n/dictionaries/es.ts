@@ -252,9 +252,9 @@ const es: Dictionary = {
   },
   pricing: {
     eyebrow: "Precios",
-    titleA: "Empieza con todo.",
+    titleA: "Empieza gratis.",
     titleB: "Quédate con lo que necesites.",
-    trial: "Cada instalación empieza con 14 días de Pro gratis. Sin tarjeta.",
+    trial: "Cada instalación empieza con 14 días de Pro gratis. Sin tarjeta. El Coach IA es una suscripción mensual aparte.",
     plans: [
       {
         key: "free",
@@ -291,7 +291,7 @@ const es: Dictionary = {
     items: [
       { q: "¿Cuándo sale RepAI?", a: "Muy pronto. RepAI terminó su fase de pruebas en Google Play y estamos puliendo los últimos detalles. Únete a la lista y serás de los primeros en saberlo." },
       { q: "¿Está en iPhone?", a: "Primero Android. La app también está hecha para iOS: elige iPhone al apuntarte y te escribiremos cuando esté lista." },
-      { q: "¿Es gratis?", a: "Sí. El registro, el historial, las gráficas y los programas son gratis para siempre. Cada instalación también recibe 14 días de Pro para probarlo todo." },
+      { q: "¿Es gratis?", a: "Sí. El registro, el historial, las gráficas y los programas son gratis para siempre. Cada instalación también recibe 14 días de Pro gratis. El Coach IA no forma parte de la prueba: es una suscripción mensual aparte." },
       { q: "¿Necesito una cuenta?", a: "No. Puedes registrar entrenamientos sin cuenta. Solo la necesitas para las funciones de IA y la sincronización en la nube." },
       { q: "¿Qué sabe de mí el coach IA?", a: "Solo lo que registras: entrenamientos, récords, medidas y tu objetivo. Lo usa para darte consejos a tu medida. Nunca vendemos tus datos." },
       { q: "¿Cómo funciona la lista de espera?", a: "Todos reciben un puesto. Comparte tu enlace y cada amigo que se una te sube 5 puestos. Cuando abramos el acceso anticipado, empezamos por arriba." },

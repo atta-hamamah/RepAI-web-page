@@ -250,9 +250,9 @@ const en = {
   },
   pricing: {
     eyebrow: "Pricing",
-    titleA: "Start with everything.",
+    titleA: "Start free.",
     titleB: "Keep what you need.",
-    trial: "Every install starts with 14 days of Pro, free. No card needed.",
+    trial: "Every install starts with 14 days of Pro, free. No card needed. AI Coach is a separate monthly plan.",
     plans: [
       {
         key: "free",
@@ -289,7 +289,7 @@ const en = {
     items: [
       { q: "When does RepAI launch?", a: "Soon. RepAI has finished its testing phase on Google Play and we're polishing the last details. Join the waitlist and you'll be the first to know." },
       { q: "Is it on iPhone?", a: "Android comes first. The app is built for iOS too, so pick iPhone when you join and we'll email you when it's ready." },
-      { q: "Is it free?", a: "Yes. Logging, history, charts and programs are free forever. Every install also gets 14 days of Pro to try everything." },
+      { q: "Is it free?", a: "Yes. Logging, history, charts and programs are free forever. Every install also gets 14 days of Pro, free. AI Coach isn't part of the trial: it's a separate monthly subscription." },
       { q: "Do I need an account?", a: "No. You can log workouts without one. An account is only needed for AI features and cloud sync." },
       { q: "What does the AI coach know about me?", a: "Only what you log: workouts, records, body stats and your goal. It uses that to give advice that fits you. We never sell your data." },
       { q: "How does the waitlist work?", a: "Everyone gets a spot in line. Share your link and every friend who joins moves you up 5 spots. When early access opens, we start from the top." },

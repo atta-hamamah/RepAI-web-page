@@ -142,17 +142,17 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
                   {/* The tool label shares the counter's line and only fades in, so a finished step never changes height. */}
-                  <p className="flex items-center gap-2 font-mono text-[11px] text-faint">
-                    <span dir="ltr">
+                  <p className="flex items-center gap-2 text-[11px] text-faint">
+                    <span dir="ltr" className="font-mono">
                       {String(i + 1).padStart(2, "0")} <span className="opacity-60">/ {String(total).padStart(2, "0")}</span>
                     </span>
                     <span
-                      dir="ltr"
                       aria-hidden={state !== "done"}
-                      className={`flex min-w-0 items-center gap-1.5 truncate transition-opacity duration-500 ${state === "done" ? "opacity-100" : "opacity-0"}`}
+                      className={`flex min-w-0 items-center gap-1.5 transition-opacity duration-500 ${state === "done" ? "opacity-100" : "opacity-0"}`}
                     >
                       <span className="size-1.5 shrink-0 rounded-full bg-mint" />
-                      {s.tool} <span className="opacity-60">· {s.time}</span>
+                      <span className="truncate">{s.tool}</span>
+                      <span dir="ltr" className="shrink-0 font-mono opacity-60">· {s.time}</span>
                     </span>
                   </p>
                   <p className={`mt-0.5 truncate font-medium ${state === "waiting" ? "text-muted" : "text-text"}`}>{s.title}</p>

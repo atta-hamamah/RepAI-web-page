@@ -7,7 +7,7 @@ export function Marquee({ items }: { items: string[] }) {
           {row.map((item, i) => (
             <span
               key={i}
-              className="flex items-center gap-3 whitespace-nowrap rounded-full border border-line bg-white/[0.025] px-5 py-2.5 text-sm text-muted"
+              className="flex items-center gap-3 whitespace-nowrap rounded-full border border-line bg-tint/[0.025] px-5 py-2.5 text-sm text-muted"
             >
               <span className={`size-1.5 rounded-full ${["bg-sky", "bg-violet", "bg-amber", "bg-mint"][i % 4]}`} />
               {item}

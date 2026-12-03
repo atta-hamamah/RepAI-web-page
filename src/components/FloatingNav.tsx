@@ -47,8 +47,8 @@ export function FloatingNav({ links, cta, ctaHref }: { links: Link[]; cta: strin
           className="fixed inset-x-0 bottom-4 z-50 flex justify-center px-3"
           aria-label="Sections"
         >
-          <div className="flex items-center gap-1 rounded-full border border-line-strong bg-surface/80 p-1.5 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.8)] backdrop-blur-xl">
-            <a href="#top" className="hidden rounded-full bg-white/[0.04] px-4 py-2 sm:block" aria-label="RepAI">
+          <div className="flex items-center gap-1 rounded-full border border-line-strong bg-surface/80 p-1.5 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.45)] backdrop-blur-xl">
+            <a href="#top" className="hidden rounded-full bg-tint/[0.04] px-4 py-2 sm:block" aria-label="RepAI">
               <Logo size={22} className="[&_span]:text-base" />
             </a>
             <div className="hidden items-center lg:flex">
@@ -59,7 +59,7 @@ export function FloatingNav({ links, cta, ctaHref }: { links: Link[]; cta: strin
                   className={`relative rounded-full px-4 py-2 text-sm transition ${active === l.id ? "text-text" : "text-muted hover:text-text"}`}
                 >
                   {active === l.id && (
-                    <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-white/[0.08]" transition={{ type: "spring", stiffness: 380, damping: 32 }} />
+                    <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-full bg-tint/[0.08]" transition={{ type: "spring", stiffness: 380, damping: 32 }} />
                   )}
                   <span className="relative">{l.label}</span>
                 </a>

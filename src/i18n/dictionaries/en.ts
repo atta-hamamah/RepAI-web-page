@@ -14,6 +14,8 @@ const en = {
     getApp: "Get the app",
     language: "Language",
     skip: "Skip to content",
+    toLight: "Switch to light mode",
+    toDark: "Switch to dark mode",
   },
   hero: {
     eyebrow: "Coming soon to Google Play",

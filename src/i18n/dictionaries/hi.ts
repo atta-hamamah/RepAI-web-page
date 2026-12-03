@@ -16,6 +16,8 @@ const hi: Dictionary = {
     getApp: "ऐप पाएं",
     language: "भाषा",
     skip: "सामग्री पर जाएं",
+    toLight: "लाइट मोड पर जाएं",
+    toDark: "डार्क मोड पर जाएं",
   },
   hero: {
     eyebrow: "जल्द ही Google Play पर",

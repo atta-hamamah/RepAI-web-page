@@ -42,7 +42,7 @@ export function Pricing({ t, getApp }: { t: Dictionary["pricing"]; getApp: strin
                   <ul className="mt-6 flex-1 space-y-3">
                     {p.features.map((f) => (
                       <li key={f} className="flex items-start gap-2.5 text-sm">
-                        <span className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full ${hot ? "bg-sky/20 text-sky" : "bg-white/[0.06] text-muted"}`}>
+                        <span className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full ${hot ? "bg-sky/20 text-sky" : "bg-tint/[0.06] text-muted"}`}>
                           <Check className="size-3" aria-hidden />
                         </span>
                         <span className="text-text/90">{f}</span>

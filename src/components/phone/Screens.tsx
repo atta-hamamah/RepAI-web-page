@@ -107,7 +107,7 @@ export function ChatScreen({ t }: { t: PhoneCopy["chat"] }) {
           {t.reply}
           <span className="mt-2 flex gap-1.5" dir="ltr">
             {["80×5", "80×5", "80×4"].map((s, i) => (
-              <span key={i} className={`rounded-md px-1.5 py-0.5 font-mono text-[10px] ${i === 2 ? "bg-rose/15 text-rose" : "bg-white/[0.06] text-muted"}`}>
+              <span key={i} className={`rounded-md px-1.5 py-0.5 font-mono text-[10px] ${i === 2 ? "bg-rose/15 text-rose" : "bg-tint/[0.06] text-muted"}`}>
                 {s}
               </span>
             ))}
@@ -147,7 +147,7 @@ export function PlanScreen({ t }: { t: PhoneCopy["plan"] }) {
       <div className="py-2">
         <p className="text-[10px] uppercase tracking-wider text-violet">{t.week}</p>
         <p className="text-[18px] font-semibold">{t.title}</p>
-        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/[0.06]">
+        <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-tint/[0.06]">
           <motion.div initial={{ width: 0 }} animate={{ width: "33%" }} transition={{ duration: 0.8 }} className="h-full rounded-full bg-gradient-to-r from-sky to-violet" />
         </div>
       </div>
@@ -162,7 +162,7 @@ export function PlanScreen({ t }: { t: PhoneCopy["plan"] }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 + i * 0.06 }}
               className={`flex items-center gap-3 rounded-xl px-3 py-2 ${
-                today ? "bg-gradient-to-r from-sky/20 to-violet/15 ring-1 ring-sky/40" : rest ? "bg-white/[0.02]" : "bg-surface-2"
+                today ? "bg-gradient-to-r from-sky/20 to-violet/15 ring-1 ring-sky/40" : rest ? "bg-tint/[0.02]" : "bg-surface-2"
               }`}
             >
               <span className={`w-8 text-[10px] font-medium ${today ? "text-sky" : "text-faint"}`}>{d}</span>
@@ -219,7 +219,7 @@ export function PrScreen({ t }: { t: PhoneCopy["pr"] }) {
         <span className="flex items-center gap-1 rounded-full bg-mint/15 px-2.5 py-1 text-[11px] font-semibold text-mint" dir="ltr">
           <TrendingUp className="size-3" /> {t.up}
         </span>
-        <span className="flex items-center gap-1 rounded-full bg-white/[0.06] px-2.5 py-1 text-[11px] text-muted">
+        <span className="flex items-center gap-1 rounded-full bg-tint/[0.06] px-2.5 py-1 text-[11px] text-muted">
           <Flame className="size-3 text-amber" /> {t.e1rm}
         </span>
       </div>

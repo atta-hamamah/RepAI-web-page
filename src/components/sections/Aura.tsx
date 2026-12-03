@@ -49,7 +49,7 @@ export function AuraSection({ t }: { t: Aura }) {
                 onClick={() => choose(i)}
                 aria-pressed={sel === i}
                 className={`flex items-center gap-2.5 rounded-full border px-4 py-2.5 text-sm transition ${
-                  sel === i ? "border-line-strong bg-white/[0.08] text-text" : "border-line text-muted hover:text-text"
+                  sel === i ? "border-line-strong bg-tint/[0.08] text-text" : "border-line text-muted hover:text-text"
                 }`}
               >
                 <S.Icon className="size-4" style={{ color: S.accent }} aria-hidden />
@@ -122,7 +122,7 @@ function AuraCard({ mode, t, active = false }: { mode: Aura["modes"][number]; t:
         />
       )}
       <div
-        className="relative flex aspect-[9/15] flex-col overflow-hidden rounded-[30px] border border-white/10 p-6 text-white shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)]"
+        className="theme-dark relative flex aspect-[9/15] flex-col overflow-hidden rounded-[30px] border border-white/10 p-6 text-white shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)]"
         style={{ background: S.bg }}
       >
         <div aria-hidden className="noise absolute inset-0" />

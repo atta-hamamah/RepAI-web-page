@@ -62,7 +62,7 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
     // Fixed row height on desktop so changing text (steps finishing, tab switches, longer languages) never resizes the cards.
     <div ref={root} className="mt-14 grid gap-4 lg:h-[620px] lg:grid-cols-12">
       {/* 3D card */}
-      <div className="card relative isolate min-h-[520px] overflow-hidden lg:col-span-5 lg:min-h-0">
+      <div className="theme-dark card relative isolate min-h-[520px] overflow-hidden lg:col-span-5 lg:min-h-0">
         <div
           aria-hidden
           className="absolute inset-0 -z-10"
@@ -97,9 +97,9 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
           <AnimatePresence mode="wait">
             <motion.div key={tab} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.35 }}>
               <p className="text-center font-display text-3xl font-medium tracking-tight sm:text-4xl">{scenario.label}</p>
-              <div className="mt-4 rounded-2xl border border-white/10 bg-white/[0.07] p-3.5 backdrop-blur-md">
+              <div className="mt-4 rounded-2xl border border-tint/10 bg-tint/[0.07] p-3.5 backdrop-blur-md">
                 <div className="flex items-center gap-2 text-xs text-faint">
-                  <span className="grid size-5 place-items-center rounded-full bg-white/10 text-[10px] font-semibold text-text">{t.you.slice(0, 1)}</span>
+                  <span className="grid size-5 place-items-center rounded-full bg-tint/10 text-[10px] font-semibold text-text">{t.you.slice(0, 1)}</span>
                   {t.you}
                 </div>
                 <p className="mt-1.5 text-sm leading-snug text-text sm:text-[15px]">{scenario.prompt}</p>
@@ -133,10 +133,10 @@ export function HeroBento({ t, joinHref }: { t: Hero; joinHref: string }) {
               transition={{ delay: i * 0.05, duration: 0.4 }}
               className={`min-h-0 flex-1 overflow-hidden rounded-[22px] border p-4 transition-[background-color,border-color,box-shadow] duration-500 ${
                 state === "done"
-                  ? "border-line bg-white/[0.035]"
+                  ? "border-line bg-tint/[0.035]"
                   : state === "working"
                     ? "border-sky/40 bg-sky/[0.07] shadow-[0_0_40px_-12px_rgba(79,184,255,0.6)]"
-                    : "border-line/60 bg-white/[0.015]"
+                    : "border-line/60 bg-tint/[0.015]"
               }`}
             >
               <div className="flex items-start justify-between gap-3">
@@ -209,7 +209,7 @@ function WeekCard({ t }: { t: Hero["dashboard"] }) {
     <div className="card p-5">
       <div className="flex items-center justify-between">
         <p className="text-sm font-medium">{t.title}</p>
-        <span className="rounded-full bg-white/[0.06] px-2 py-0.5 font-mono text-[11px] text-faint" dir="ltr">
+        <span className="rounded-full bg-tint/[0.06] px-2 py-0.5 font-mono text-[11px] text-faint" dir="ltr">
           W48
         </span>
       </div>
@@ -220,7 +220,7 @@ function WeekCard({ t }: { t: Hero["dashboard"] }) {
           { k: t.volume, v: "12.4t", c: "text-amber" },
           { k: t.minutes, v: "214", c: "text-mint" },
         ].map((s) => (
-          <div key={s.k} className="rounded-2xl border border-line bg-white/[0.02] p-3">
+          <div key={s.k} className="rounded-2xl border border-line bg-tint/[0.02] p-3">
             <p className="text-[11px] text-faint">{s.k}</p>
             <p className={`font-display text-2xl font-semibold tabular-nums ${s.c}`} dir="ltr">
               {s.v}
@@ -236,7 +236,7 @@ function WeekCard({ t }: { t: Hero["dashboard"] }) {
               whileInView={{ height: `${Math.max(h, 0.06) * 48}px` }}
               viewport={{ once: true }}
               transition={{ delay: 0.3 + i * 0.07, duration: 0.6, ease: "easeOut" }}
-              className={`w-full rounded-md ${h === 0 ? "bg-white/[0.06]" : i === 5 ? "bg-gradient-to-t from-orange to-gold" : "bg-gradient-to-t from-sky-deep to-sky"}`}
+              className={`w-full rounded-md ${h === 0 ? "bg-tint/[0.06]" : i === 5 ? "bg-gradient-to-t from-orange to-gold" : "bg-gradient-to-t from-sky-deep to-sky"}`}
             />
             <span className="text-[10px] text-faint">{t.days[i]}</span>
           </div>

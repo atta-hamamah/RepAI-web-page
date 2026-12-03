@@ -37,7 +37,7 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-label={label}
-        className="flex items-center gap-1.5 rounded-full border border-line bg-white/[0.04] px-3 py-2 text-sm text-muted backdrop-blur transition hover:text-text"
+        className="flex items-center gap-1.5 rounded-full border border-line bg-tint/[0.04] px-3 py-2 text-sm text-muted backdrop-blur transition hover:text-text"
       >
         <Globe className="size-4" aria-hidden />
         <span>{localeNames[locale]}</span>
@@ -55,7 +55,7 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
                 href={hrefFor(l)}
                 hrefLang={l}
                 lang={l}
-                className={`flex items-center justify-between rounded-xl px-3 py-2 text-sm transition hover:bg-white/[0.06] ${
+                className={`flex items-center justify-between rounded-xl px-3 py-2 text-sm transition hover:bg-tint/[0.06] ${
                   l === locale ? "text-text" : "text-muted"
                 }`}
               >

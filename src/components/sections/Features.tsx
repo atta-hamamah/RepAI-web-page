@@ -119,10 +119,10 @@ export function Features({ t }: { t: F }) {
                 { c: "bg-amber", n: "C1", w: "w-1/2" },
                 { c: "bg-amber", n: "C2", w: "w-3/5" },
               ].map((r, i) => (
-                <div key={i} className="flex items-center gap-2 rounded-xl bg-white/[0.03] p-2">
+                <div key={i} className="flex items-center gap-2 rounded-xl bg-tint/[0.03] p-2">
                   <span className={`h-6 w-1 rounded-full ${r.c}`} />
                   <span className="font-mono text-[10px] text-faint">{r.n}</span>
-                  <span className={`h-2 rounded-full bg-white/10 ${r.w}`} />
+                  <span className={`h-2 rounded-full bg-tint/10 ${r.w}`} />
                   {i === 0 && <Link2 className="ms-auto size-3.5 text-violet" aria-hidden />}
                 </div>
               ))}
@@ -135,7 +135,7 @@ export function Features({ t }: { t: F }) {
                 <span
                   key={label}
                   className={`rounded-xl px-3 py-2.5 text-center text-xs font-medium ${
-                    ["bg-sky/15 text-sky", "bg-violet/15 text-violet", "bg-amber/15 text-amber", "bg-mint/15 text-mint"][i] ?? "bg-white/[0.06] text-muted"
+                    ["bg-sky/15 text-sky", "bg-violet/15 text-violet", "bg-amber/15 text-amber", "bg-mint/15 text-mint"][i] ?? "bg-tint/[0.06] text-muted"
                   }`}
                 >
                   {label}
@@ -152,7 +152,7 @@ export function Features({ t }: { t: F }) {
                 { v: "38.5", d: "+0.8", up: true },
                 { v: "14.2%", d: "−1.1", up: false },
               ].map((m, i) => (
-                <div key={i} className="flex items-center justify-between rounded-xl bg-white/[0.03] px-3 py-2 text-sm">
+                <div key={i} className="flex items-center justify-between rounded-xl bg-tint/[0.03] px-3 py-2 text-sm">
                   <span className="text-muted">{t.mock.measures[i]}</span>
                   <span className="flex items-center gap-2" dir="ltr">
                     <span className="font-semibold tabular-nums">{m.v}</span>
@@ -190,7 +190,7 @@ export function Features({ t }: { t: F }) {
               <div className="grid size-20 shrink-0 place-items-center rounded-2xl bg-mint/15 text-mint">
                 <FileSpreadsheet className="size-9" aria-hidden />
               </div>
-              <pre className="min-w-0 flex-1 overflow-hidden rounded-xl border border-line bg-ink/60 p-3 font-mono text-[10.5px] leading-relaxed text-muted">
+              <pre className="min-w-0 flex-1 overflow-hidden rounded-xl border border-line bg-surface-2 p-3 font-mono text-[10.5px] leading-relaxed text-muted">
 {`date,exercise,set,kg,reps
 2026-11-24,Bench Press,1,80,8
 2026-11-24,Bench Press,2,82.5,6

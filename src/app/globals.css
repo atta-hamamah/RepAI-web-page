@@ -1,24 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  /* Always dark, whatever the theme: text on bright buttons. */
   --color-ink: #05070d;
-  --color-bg: #07090f;
-  --color-surface: #0d111d;
-  --color-surface-2: #131828;
-  --color-surface-3: #1a2033;
-  --color-line: rgb(255 255 255 / 0.08);
-  --color-line-strong: rgb(255 255 255 / 0.14);
-  --color-text: #eef1f8;
-  --color-muted: #a3abc2;
-  --color-faint: #77809b;
-  --color-sky: #4fb8ff;
-  --color-sky-deep: #2e9bef;
-  --color-violet: #9b8cff;
-  --color-amber: #ffa94d;
-  --color-orange: #ff8a3d;
-  --color-gold: #ffc24a;
-  --color-mint: #3dd68c;
-  --color-rose: #ff6b6b;
 
   --animate-marquee: marquee 45s linear infinite;
   --animate-spin-slow: spin 3s linear infinite;
@@ -26,7 +10,88 @@
   --animate-pulse-ring: pulse-ring 2.4s ease-out infinite;
 }
 
+/*
+ * Theme colors. The page follows <html data-theme="light|dark"> (set before paint by the script
+ * in layout.tsx). Anything with .theme-dark stays dark in light mode: the 3D card, phone mockups.
+ * `tint` is the foreground used for translucent overlays (white on dark, navy on light).
+ */
+:root,
+.theme-dark {
+  --bg: #07090f;
+  --surface: #0d111d;
+  --surface-2: #131828;
+  --surface-3: #1a2033;
+  --line: rgb(255 255 255 / 0.08);
+  --line-strong: rgb(255 255 255 / 0.14);
+  --text: #eef1f8;
+  --muted: #a3abc2;
+  --faint: #77809b;
+  --tint: #ffffff;
+  --sky: #4fb8ff;
+  --sky-deep: #2e9bef;
+  --violet: #9b8cff;
+  --amber: #ffa94d;
+  --orange: #ff8a3d;
+  --gold: #ffc24a;
+  --mint: #3dd68c;
+  --rose: #ff6b6b;
+  --soft-a: #8b93ad;
+  --soft-b: #5d6580;
+  --card-bg: transparent;
+  --card-shadow: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 30px 60px -30px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+/* `color` inherits as a resolved value, so dark islands must set their own. */
+.theme-dark {
+  color: var(--text);
+}
+
+[data-theme="light"] {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-2: #f0f2f8;
+  --surface-3: #e6e9f2;
+  --line: rgb(11 16 32 / 0.09);
+  --line-strong: rgb(11 16 32 / 0.16);
+  --text: #0d1222;
+  --muted: #4a5470;
+  --faint: #7a8299;
+  --tint: #0b1020;
+  --sky: #1a7fd6;
+  --sky-deep: #1260aa;
+  --violet: #5b4ae0;
+  --amber: #c76a12;
+  --orange: #e0661a;
+  --gold: #c58b06;
+  --mint: #12935d;
+  --rose: #d63c3c;
+  --soft-a: #8a91a8;
+  --soft-b: #aab0c2;
+  --card-bg: #ffffff;
+  --card-shadow: 0 1px 0 rgb(255 255 255 / 0.8) inset, 0 24px 50px -28px rgb(20 30 60 / 0.25);
+  color-scheme: light;
+}
+
 @theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-tint: var(--tint);
+  --color-sky: var(--sky);
+  --color-sky-deep: var(--sky-deep);
+  --color-violet: var(--violet);
+  --color-amber: var(--amber);
+  --color-orange: var(--orange);
+  --color-gold: var(--gold);
+  --color-mint: var(--mint);
+  --color-rose: var(--rose);
+
   --font-sans: var(--font-inter), var(--font-arabic), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-display-latin), var(--font-arabic), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -68,11 +133,11 @@
 html {
   scroll-behavior: smooth;
   background: var(--color-bg);
-  color-scheme: dark;
 }
 
 body {
   background: var(--color-bg);
+  transition: background-color 0.3s ease, color 0.3s ease;
   color: var(--color-text);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -94,10 +159,11 @@ body {
 
 @layer components {
   .card {
-    background: linear-gradient(180deg, rgb(255 255 255 / 0.045), rgb(255 255 255 / 0.015));
+    background-color: var(--card-bg);
+    background-image: linear-gradient(180deg, color-mix(in srgb, var(--tint) 4.5%, transparent), color-mix(in srgb, var(--tint) 1.5%, transparent));
     border: 1px solid var(--color-line);
     border-radius: 28px;
-    box-shadow: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 30px 60px -30px rgb(0 0 0 / 0.6);
+    box-shadow: var(--card-shadow);
   }
 
   .text-gradient-brand {
@@ -108,7 +174,7 @@ body {
   }
 
   .text-gradient-soft {
-    background: linear-gradient(180deg, #8b93ad 0%, #5d6580 100%);
+    background: linear-gradient(180deg, var(--soft-a) 0%, var(--soft-b) 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -139,7 +205,8 @@ body {
     padding: 0.85rem 1.5rem;
     font-weight: 600;
     color: #06121f;
-    background: linear-gradient(135deg, #8ad1ff 0%, var(--color-sky) 45%, var(--color-sky-deep) 100%);
+    /* Fixed colors: the same bright button in both themes. */
+    background: linear-gradient(135deg, #8ad1ff 0%, #4fb8ff 45%, #2e9bef 100%);
     box-shadow: 0 10px 30px -10px rgb(79 184 255 / 0.7), 0 1px 0 rgb(255 255 255 / 0.5) inset;
     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
   }
@@ -162,7 +229,7 @@ body {
     padding: 0.85rem 1.5rem;
     font-weight: 600;
     color: #1d0d00;
-    background: linear-gradient(135deg, var(--color-gold), var(--color-orange));
+    background: linear-gradient(135deg, #ffc24a, #ff8a3d);
     box-shadow: 0 10px 30px -10px rgb(255 138 61 / 0.7), 0 1px 0 rgb(255 255 255 / 0.45) inset;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
@@ -179,12 +246,12 @@ body {
     padding: 0.85rem 1.4rem;
     font-weight: 500;
     color: var(--color-text);
-    background: rgb(255 255 255 / 0.05);
+    background: color-mix(in srgb, var(--tint) 5%, transparent);
     border: 1px solid var(--color-line-strong);
     transition: background 0.2s ease;
   }
   .btn-ghost:hover {
-    background: rgb(255 255 255 / 0.1);
+    background: color-mix(in srgb, var(--tint) 10%, transparent);
   }
 
   .eyebrow {
@@ -207,8 +274,8 @@ body {
 
   .grid-bg {
     background-image:
-      linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+      linear-gradient(color-mix(in srgb, var(--tint) 4%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--tint) 4%, transparent) 1px, transparent 1px);
     background-size: 56px 56px;
     mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
   }

@@ -16,6 +16,8 @@ const es: Dictionary = {
     getApp: "Descargar",
     language: "Idioma",
     skip: "Ir al contenido",
+    toLight: "Cambiar a modo claro",
+    toDark: "Cambiar a modo oscuro",
   },
   hero: {
     eyebrow: "Muy pronto en Google Play",

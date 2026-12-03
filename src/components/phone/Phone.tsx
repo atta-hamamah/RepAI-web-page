@@ -23,7 +23,7 @@ export function Phone({
 }) {
   const depth = 7;
   return (
-    <div className={`[perspective:1800px] ${className}`}>
+    <div className={`theme-dark [perspective:1800px] ${className}`}>
       <motion.div
         style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
         className={`relative mx-auto aspect-[9/19] ${width}`}
@@ -33,7 +33,7 @@ export function Phone({
           <div
             key={i}
             aria-hidden
-            className="absolute inset-0 rounded-[46px] border border-white/10"
+            className="absolute inset-0 rounded-[46px] border border-tint/10"
             style={{
               transform: `translateZ(${-(i + 1) * 2.2}px)`,
               background: i === depth - 1 ? "linear-gradient(160deg,#30384f,#0b0e16)" : "#1b2131",

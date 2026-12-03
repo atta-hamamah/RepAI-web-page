@@ -21,7 +21,7 @@ export function LegalPage({ t, locale, title, children }: { t: Dictionary; local
           <p className="mt-3 text-sm text-faint">
             {t.legal.updated}: <time dateTime={site.legalUpdated}>{site.legalUpdated}</time>
           </p>
-          {locale !== "en" && <p className="mt-4 rounded-2xl border border-line bg-white/[0.03] px-4 py-3 text-sm text-muted">{t.legal.englishOnly}</p>}
+          {locale !== "en" && <p className="mt-4 rounded-2xl border border-line bg-tint/[0.03] px-4 py-3 text-sm text-muted">{t.legal.englishOnly}</p>}
           <div
             lang="en"
             dir="ltr"

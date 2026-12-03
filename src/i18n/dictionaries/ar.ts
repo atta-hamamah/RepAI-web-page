@@ -16,6 +16,8 @@ const ar: Dictionary = {
     getApp: "حمّل التطبيق",
     language: "اللغة",
     skip: "انتقل إلى المحتوى",
+    toLight: "التبديل إلى الوضع الفاتح",
+    toDark: "التبديل إلى الوضع الداكن",
   },
   hero: {
     eyebrow: "قريبًا على Google Play",

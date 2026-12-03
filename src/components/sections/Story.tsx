@@ -9,7 +9,9 @@ import { Reveal } from "../ui/Reveal";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
 const ICONS = [Dumbbell, Bot, CalendarCheck, Trophy];
-const ACCENTS = ["#3DD68C", "#4FB8FF", "#9B8CFF", "#FFA94D"];
+// Theme colors, so they darken in light mode for contrast.
+const ACCENTS = ["var(--mint)", "var(--sky)", "var(--violet)", "var(--amber)"];
+const alpha = (color: string, pct: number) => `color-mix(in srgb, ${color} ${pct}%, transparent)`;
 
 export function Story({ t, phone }: { t: Dictionary["story"]; phone: Dictionary["phone"] }) {
   const steps = t.steps;
@@ -67,7 +69,7 @@ export function Story({ t, phone }: { t: Dictionary["story"]; phone: Dictionary[
                       type="button"
                       onClick={() => jump(i)}
                       className={`flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm transition ${
-                        active === i ? "border-line-strong bg-white/[0.07] text-text" : "border-transparent text-faint hover:text-muted"
+                        active === i ? "border-line-strong bg-tint/[0.07] text-text" : "border-transparent text-faint hover:text-muted"
                       }`}
                     >
                       <Icon className="size-4" style={{ color: active === i ? ACCENTS[i] : undefined }} aria-hidden />
@@ -95,11 +97,10 @@ export function Story({ t, phone }: { t: Dictionary["story"]; phone: Dictionary[
             </div>
 
             <div className="relative flex justify-center">
-              <motion.div
+              <div
                 aria-hidden
                 className="absolute top-1/2 left-1/2 size-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
-                animate={{ background: `radial-gradient(closest-side, ${ACCENTS[active]}40, transparent)` }}
-                transition={{ duration: 0.8 }}
+                style={{ background: `radial-gradient(closest-side, ${alpha(ACCENTS[active], 25)}, transparent)` }}
               />
               <Phone rotateX={rotateX} rotateY={rotateY} width="w-[min(300px,calc((100vh-170px)*9/19))]">
                 <AnimatePresence mode="wait">
@@ -138,7 +139,7 @@ export function Story({ t, phone }: { t: Dictionary["story"]; phone: Dictionary[
               <StepText step={s} accent={ACCENTS[i]} />
             </Reveal>
             <Reveal delay={0.1} className="relative mt-10">
-              <div aria-hidden className="absolute top-1/2 left-1/2 size-80 -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl" style={{ background: `radial-gradient(closest-side, ${ACCENTS[i]}40, transparent)` }} />
+              <div aria-hidden className="absolute top-1/2 left-1/2 size-80 -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl" style={{ background: `radial-gradient(closest-side, ${alpha(ACCENTS[i], 25)}, transparent)` }} />
               <Phone rotateY={-10} rotateX={6}>{screens[i]}</Phone>
             </Reveal>
           </div>
@@ -162,7 +163,7 @@ function StepText({ step, accent }: { step: Dictionary["story"]["steps"][number]
       <ul className="mt-6 grid max-w-lg gap-2.5 sm:grid-cols-2">
         {step.bullets.map((b) => (
           <li key={b} className="flex items-center gap-2.5 text-sm text-text/90">
-            <span className="grid size-5 shrink-0 place-items-center rounded-full" style={{ background: `${accent}22`, color: accent }}>
+            <span className="grid size-5 shrink-0 place-items-center rounded-full" style={{ background: alpha(accent, 14), color: accent }}>
               <Check className="size-3" aria-hidden />
             </span>
             {b}

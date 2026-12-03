@@ -1,5 +1,6 @@
 import { Logo } from "./ui/Logo";
 import { LanguageSwitcher } from "./ui/LanguageSwitcher";
+import { ThemeToggle } from "./ui/ThemeToggle";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 import type { Locale } from "@/i18n/config";
 import { site } from "@/lib/site";
@@ -19,14 +20,15 @@ export function Header({ t, locale, home = true }: { t: Dictionary; locale: Loca
         <a href={`/${locale}`} aria-label="RepAI">
           <Logo />
         </a>
-        <nav className="hidden items-center gap-1 rounded-full border border-line bg-white/[0.03] p-1 backdrop-blur md:flex">
+        <nav className="hidden items-center gap-1 rounded-full border border-line bg-tint/[0.03] p-1 backdrop-blur md:flex">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="rounded-full px-4 py-2 text-sm text-muted transition hover:bg-white/[0.06] hover:text-text">
+            <a key={l.href} href={l.href} className="rounded-full px-4 py-2 text-sm text-muted transition hover:bg-tint/[0.06] hover:text-text">
               {l.label}
             </a>
           ))}
         </nav>
         <div className="flex items-center gap-2">
+          <ThemeToggle toLight={t.nav.toLight} toDark={t.nav.toDark} />
           <LanguageSwitcher locale={locale} label={t.nav.language} />
           <a
             href={site.launched ? site.playStoreUrl : `${base}#join`}

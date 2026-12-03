@@ -60,7 +60,7 @@ export function WaitlistForm({
           {!compact && (
             <fieldset className="mb-4">
               <legend className="mb-2 text-sm text-muted">{t.platformLabel}</legend>
-              <div className="inline-flex rounded-full border border-line bg-white/[0.03] p-1">
+              <div className="inline-flex rounded-full border border-line bg-tint/[0.03] p-1">
                 {(["android", "ios"] as const).map((p) => (
                   <button
                     key={p}
@@ -68,7 +68,7 @@ export function WaitlistForm({
                     onClick={() => setPlatform(p)}
                     aria-pressed={platform === p}
                     className={`flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition ${
-                      platform === p ? "bg-white text-ink shadow" : "text-muted hover:text-text"
+                      platform === p ? "bg-text text-bg shadow" : "text-muted hover:text-text"
                     }`}
                   >
                     <Smartphone className="size-4" aria-hidden />
@@ -80,7 +80,7 @@ export function WaitlistForm({
           )}
 
           <div
-            className={`flex w-full gap-2 rounded-full border border-line-strong bg-white/[0.04] p-1.5 backdrop-blur focus-within:border-sky/60 focus-within:ring-4 focus-within:ring-sky/15 ${
+            className={`flex w-full gap-2 rounded-full border border-line-strong bg-tint/[0.04] p-1.5 backdrop-blur focus-within:border-sky/60 focus-within:ring-4 focus-within:ring-sky/15 ${
               compact ? "" : "sm:p-2"
             }`}
           >
@@ -173,7 +173,7 @@ function WaitlistSuccess({ t, locale, compact }: { t: JoinCopy; locale: string; 
         </div>
       </div>
 
-      <div className="mt-5 flex items-center gap-2 rounded-2xl border border-line bg-ink/60 p-1.5 ps-4">
+      <div className="mt-5 flex items-center gap-2 rounded-2xl border border-line bg-surface-2/70 p-1.5 ps-4">
         <span className="min-w-0 flex-1 truncate font-mono text-sm text-sky" dir="ltr">
           {link.replace(/^https?:\/\//, "")}
         </span>

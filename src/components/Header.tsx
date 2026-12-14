@@ -9,6 +9,7 @@ export function Header({ t, locale, home = true }: { t: Dictionary; locale: Loca
   const base = home ? "" : `/${locale}`;
   const links = [
     { href: `${base}#how`, label: t.nav.coach },
+    { href: `${base}#crew`, label: t.nav.crew },
     { href: `${base}#aura`, label: t.nav.aura },
     { href: `${base}#features`, label: t.nav.features },
     { href: `${base}#pricing`, label: t.nav.pricing },

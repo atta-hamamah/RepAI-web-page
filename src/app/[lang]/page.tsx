@@ -5,6 +5,7 @@ import { Hero } from "@/components/sections/Hero";
 import { Marquee } from "@/components/sections/Marquee";
 import { Story } from "@/components/sections/Story";
 import { AuraSection } from "@/components/sections/Aura";
+import { Crew } from "@/components/sections/Crew";
 import { Features } from "@/components/sections/Features";
 import { Pricing } from "@/components/sections/Pricing";
 import { Faq } from "@/components/sections/Faq";
@@ -24,6 +25,7 @@ export default async function Home() {
         <Hero t={t} />
         <Marquee items={t.marquee} />
         <Story t={t.story} phone={t.phone} />
+        <Crew t={t.crew} />
         <AuraSection t={t.aura} />
         <Features t={t.features} />
         <Pricing t={t.pricing} getApp={t.nav.getApp} />
@@ -34,6 +36,7 @@ export default async function Home() {
       <FloatingNav
         links={[
           { id: "how", label: t.nav.coach },
+          { id: "crew", label: t.nav.crew },
           { id: "aura", label: t.nav.aura },
           { id: "features", label: t.nav.features },
           { id: "pricing", label: t.nav.pricing },

@@ -4,7 +4,7 @@ The pre-launch website for **RepAI: AI Gym Log & Tracker**. It shows off the app
 
 - **Next.js 16** (App Router, Cache Components), **Tailwind CSS 4**, **Motion** for animation
 - **3D**: a particle object built with React Three Fiber that morphs between an AI orb, a bar chart, a dumbbell and a knot (hero), a metallic dumbbell (join section), and a CSS 3D phone driven by scroll
-- **5 languages**: English, Arabic (right to left), French, Spanish, Hindi, at `/en`, `/ar`, `/fr`, `/es`, `/hi`. Visitors to `/` are sent to their browser language.
+- **11 languages**: English, Arabic (right to left), French, Spanish, Hindi, Brazilian Portuguese, German, Turkish, Indonesian, Japanese and Korean, at `/en`, `/ar`, `/fr`, `/es`, `/hi`, `/pt`, `/de`, `/tr`, `/id`, `/ja`, `/ko`. Visitors to `/` are sent to their browser language.
 - **Waitlist**: stored in the app's existing Convex backend (`gym-log/convex/waitlist.ts`), with no separate server. Each person gets a spot and a referral link; every friend who joins moves them up 5 spots.
 - **Store-required pages**: privacy policy, terms of service, and an account-deletion page for Google Play's data deletion requirement
 - SEO: per-language metadata and `hreflang`, sitemap, robots, a generated Open Graph image and JSON-LD
@@ -38,7 +38,7 @@ npm run dev                  # http://localhost:3000
 
 | What | Where |
 | --- | --- |
-| All page text, in every language | `src/i18n/dictionaries/{en,ar,fr,es,hi}.ts` (TypeScript checks that each language has every key) |
+| All page text, in every language | `src/i18n/dictionaries/{en,ar,fr,es,hi,pt,de,tr,id,ja,ko}.ts` (TypeScript checks that each language has every key) |
 | Prices, FAQ, waitlist copy | Same files: the `pricing`, `faq` and `join` sections |
 | Domain, contact email, Play Store link, counter threshold | `src/lib/site.ts` |
 | Hero 3D particles | `src/components/three/ParticleMorph.tsx` |

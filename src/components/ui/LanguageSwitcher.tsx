@@ -47,7 +47,7 @@ export function LanguageSwitcher({ locale, label }: { locale: Locale; label: str
         <ul
           role="listbox"
           aria-label={label}
-          className="absolute end-0 z-50 mt-2 w-44 overflow-hidden rounded-2xl border border-line-strong bg-surface-2/95 p-1.5 shadow-2xl backdrop-blur-xl"
+          className="absolute end-0 z-50 mt-2 max-h-[70vh] w-44 overflow-y-auto rounded-2xl border border-line-strong bg-surface-2/95 p-1.5 shadow-2xl backdrop-blur-xl"
         >
           {locales.map((l) => (
             <li key={l} role="option" aria-selected={l === locale}>

@@ -106,7 +106,7 @@ const en = {
     "Progress charts",
     "Body measurements",
     "Works offline",
-    "5 languages",
+    "11 languages",
   ],
   story: {
     eyebrow: "How it works",
@@ -258,10 +258,10 @@ const en = {
       body: { title: "Body tracking", body: "Weight, body fat and seven measurements, with the change over time." },
       nudges: { title: "Messages from your crew", body: "Reminders an hour before you usually train, plus check-ins from your crew. You choose how chatty." },
       offline: { title: "Works offline", body: "Your log lives on your phone. No account needed to start." },
-      languages: { title: "5 languages", body: "English, Arabic, French, Spanish and Hindi, with full right-to-left support." },
+      languages: { title: "11 languages", body: "English, Spanish, Portuguese, German, Japanese, Arabic and more, with full right-to-left support." },
       export: { title: "Your data, yours", body: "Export every set to CSV whenever you like." },
     },
-    hello: ["Hello", "مرحبا", "Bonjour", "Hola", "नमस्ते"],
+    hello: ["Hello", "مرحبا", "Bonjour", "Hola", "नमस्ते", "Olá", "Hallo", "Merhaba", "Halo", "こんにちは", "안녕하세요"],
     nudgeSamples: [
       { who: "RepAI", text: "Upper B is on the plan today. Beat last week by one rep." },
       { who: "Chad", text: "Bro. Legs. Today. The squat rack misses you." },

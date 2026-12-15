@@ -150,11 +150,23 @@ body {
   color: #fff;
 }
 
-/* Arabic and Devanagari need more line height than Latin. */
+/* Arabic, Devanagari, Japanese and Korean need more line height than Latin, and no tightening. */
 :lang(ar) .font-display,
-:lang(hi) .font-display {
+:lang(hi) .font-display,
+:lang(ja) .font-display,
+:lang(ko) .font-display {
   line-height: 1.25;
   letter-spacing: 0;
+}
+
+/* Korean breaks between words; Japanese between phrases where the browser can. */
+:lang(ko) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+:lang(ja) {
+  line-break: strict;
+  word-break: auto-phrase;
 }
 
 @layer components {

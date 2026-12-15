@@ -108,7 +108,7 @@ const fr: Dictionary = {
     "Courbes de progression",
     "Mensurations",
     "Fonctionne hors ligne",
-    "5 langues",
+    "11 langues",
   ],
   story: {
     eyebrow: "Comment ça marche",
@@ -260,10 +260,10 @@ const fr: Dictionary = {
       body: { title: "Suivi du corps", body: "Poids, masse grasse et sept mensurations, avec l'évolution dans le temps." },
       nudges: { title: "Messages de votre team", body: "Un rappel une heure avant votre séance habituelle, et des nouvelles de votre team. Vous choisissez la fréquence." },
       offline: { title: "Hors ligne", body: "Votre carnet vit sur votre téléphone. Aucun compte pour commencer." },
-      languages: { title: "5 langues", body: "Français, anglais, arabe, espagnol et hindi, avec prise en charge complète de la droite vers la gauche." },
+      languages: { title: "11 langues", body: "Français, anglais, espagnol, allemand, japonais, arabe et plus, avec prise en charge complète de la droite vers la gauche." },
       export: { title: "Vos données", body: "Exportez chaque série en CSV quand vous voulez." },
     },
-    hello: ["Bonjour", "Hello", "مرحبا", "Hola", "नमस्ते"],
+    hello: ["Bonjour", "Hello", "مرحبا", "Hola", "नमस्ते", "Olá", "Hallo", "Merhaba", "Halo", "こんにちは", "안녕하세요"],
     nudgeSamples: [
       { who: "RepAI", text: "Haut B au programme aujourd'hui. Battez la semaine dernière d'une rep." },
       { who: "Chad", text: "Frérot. Jambes. Aujourd'hui. Le rack à squat s'ennuie de toi." },

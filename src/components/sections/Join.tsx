@@ -18,7 +18,7 @@ export function Join({ t, locale }: { t: Dictionary; locale: Locale }) {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="card relative overflow-hidden p-6 sm:p-10 lg:p-14">
           <div aria-hidden className="noise absolute inset-0" />
-          <div className="relative grid items-center gap-10 lg:grid-cols-2">
+          <div className="relative grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
             <div>
               <Reveal>
                 <p className="eyebrow mb-5">{t.join.eyebrow}</p>

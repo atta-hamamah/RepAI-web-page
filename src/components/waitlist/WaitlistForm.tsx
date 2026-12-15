@@ -80,7 +80,7 @@ export function WaitlistForm({
           )}
 
           <div
-            className={`flex w-full gap-2 rounded-full border border-line-strong bg-tint/[0.04] p-1.5 backdrop-blur focus-within:border-sky/60 focus-within:ring-4 focus-within:ring-sky/15 ${
+            className={`flex w-full flex-col gap-2 rounded-[1.75rem] border border-line-strong bg-tint/[0.04] p-1.5 backdrop-blur focus-within:border-sky/60 focus-within:ring-4 focus-within:ring-sky/15 sm:flex-row sm:rounded-full ${
               compact ? "" : "sm:p-2"
             }`}
           >
@@ -97,7 +97,7 @@ export function WaitlistForm({
               placeholder={t.emailPlaceholder}
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="min-w-0 flex-1 bg-transparent px-4 text-base text-text placeholder:text-faint focus:outline-none rtl:text-right"
+              className="min-w-0 flex-1 bg-transparent px-4 py-2.5 text-base text-text placeholder:text-faint focus:outline-none sm:py-0 rtl:text-right"
             />
             <button type="submit" disabled={pending} className="btn-primary shrink-0 !px-5 !py-3 text-sm sm:text-base">
               {pending ? <Loader2 className="size-4 animate-spin" aria-hidden /> : null}

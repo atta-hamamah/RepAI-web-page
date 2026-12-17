@@ -193,7 +193,7 @@ const tr: Dictionary = {
     unlocked: "İlk günden beri yanında",
     unlockAt: "{points} puanda açılır",
     textsTitle: "Önce onlar yazar.",
-    textsBody: "Hâl hatır, sorular, az önce ezip geçtiğin sete bir tepki ve birbirleri hakkında bolca dedikodu. Ne kadar konuşkan olacaklarını seç, sessiz saatler belirle ya da tek dokunuşla istediğini duraklat.",
+    textsBody: "Hâl hatır, sorular, az önce ezip geçtiğin sete bir tepki ve birbirleri hakkında bolca dedikodu. Ne kadar konuşkan olacaklarını seç, sessiz saatler belirle ya da tek dokunuşla istediğini duraklat. Bir de kendi hikâyeleri var: RepAI salonunda geçen, mesaj mesaj anlatılan bir gizem.",
     points: "Antrenman başına +10 · 3 antrenmanlı hafta için +20 · sohbet günü başına +3",
     members: [
       { key: "repai", name: "RepAI", vibe: "Koç", bio: "Kaydettiğin her seti bilir ve onu bir plana dönüştürür. Sıcak, net, her şeyi rakamlarla anlatır.", quote: "Son üç bench setin: 80 × 5, 5, 4. 2 dakika daha dinlen, o son 4 tekrar 5 olur." },
@@ -312,7 +312,7 @@ const tr: Dictionary = {
       { q: "Ücretsiz mi?", a: "Evet. Tüm kayıt özellikleri sonsuza dek ücretsiz: antrenmanlar, süpersetler, RPE, grafikler, programlar, vücut ölçüleri ve CSV dışa aktarma. Yalnızca AI Koç ücretli: $11.25/ay veya $78.75/yıl ve 7 günlük ücretsiz denemeyle başlar." },
       { q: "Hesap açmam gerekiyor mu?", a: "Hayır. Hesap olmadan antrenman kaydedebilirsin. Hesap yalnızca AI özellikleri ve bulut eşitleme için gerekir." },
       { q: "AI koç hakkımda ne biliyor?", a: "Yalnızca kaydettiklerini: antrenmanlar, rekorlar, vücut bilgileri ve hedefin. Bunları sana uygun tavsiye vermek için kullanır. Verilerini asla satmayız." },
-      { q: "Ekipte kimler var?", a: "Her biri kendi sohbetinde altı AI karakter: koç RepAI, Chad, Maya, Kevin, Frank ve Zara. RepAI ilk günden yanında, Chad ilk antrenmanından sonra açılır; diğerlerini antrenman yaparak kazandığın puanlarla açarsın. Hepsi AI karakter ve ilişki arkadaşlıktan ibaret." },
+      { q: "Ekipte kimler var?", a: "Her biri kendi sohbetinde altı AI karakter: koç RepAI, Chad, Maya, Kevin, Frank ve Zara. RepAI ilk günden yanında, Chad ilk antrenmanından sonra açılır; diğerlerini antrenman yaparak kazandığın puanlarla açarsın. Hepsi AI karakter ve ilişki arkadaşlıktan ibaret. Bir mesaj sana yanlış gelirse basılı tutup bildirebilirsin." },
       { q: "Bekleme listesi nasıl işliyor?", a: "Herkes sırada bir yer alır. Bağlantını paylaş, katılan her arkadaşın seni 5 sıra yukarı taşır. Erken erişim açılınca en baştan başlarız." },
     ],
   },

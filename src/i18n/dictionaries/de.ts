@@ -193,7 +193,7 @@ const de: Dictionary = {
     unlocked: "Vom ersten Tag an dabei",
     unlockAt: "Ab {points} Punkten",
     textsTitle: "Sie schreiben dir zuerst.",
-    textsBody: "Nachfragen, eine Reaktion auf den Satz, den du gerade zerlegt hast, und jede Menge Tratsch übereinander. Bestimme, wie gesprächig sie sind, leg Ruhezeiten fest oder pausiere jemanden mit einem Tap.",
+    textsBody: "Nachfragen, eine Reaktion auf den Satz, den du gerade zerlegt hast, und jede Menge Tratsch übereinander. Bestimme, wie gesprächig sie sind, leg Ruhezeiten fest oder pausiere jemanden mit einem Tap. Und sie haben ihre eigene Geschichte: ein Rätsel im RepAI Gym, erzählt Nachricht für Nachricht.",
     points: "+10 pro Training · +20 für eine Woche mit 3 Trainings · +3 pro Chat-Tag",
     members: [
       { key: "repai", name: "RepAI", vibe: "Der Coach", bio: "Kennt jeden Satz, den du eingetragen hast, und macht daraus einen Plan. Herzlich, präzise, immer mit Zahlen.", quote: "Deine letzten drei Sätze Bankdrücken: 80 × 5, 5, 4. 2 Minuten mehr Pause und aus der 4 wird eine 5." },
@@ -312,7 +312,7 @@ const de: Dictionary = {
       { q: "Ist die App kostenlos?", a: "Ja. Alle Funktionen zum Eintragen sind für immer gratis: Trainings, Supersätze, RPE, Diagramme, Programme, Körpermaße und CSV-Export. Nur der KI-Coach kostet etwas: $11.25/Monat oder $78.75/Jahr, und er startet mit einer 7-tägigen kostenlosen Testphase." },
       { q: "Brauche ich ein Konto?", a: "Nein. Trainings kannst du ohne Konto eintragen. Du brauchst es nur für KI-Funktionen und Cloud-Sync." },
       { q: "Was weiß der KI-Coach über mich?", a: "Nur, was du einträgst: Trainings, Rekorde, Körperdaten und dein Ziel. Damit gibt er dir passende Tipps. Wir verkaufen deine Daten niemals." },
-      { q: "Wer ist in der Crew?", a: "Sechs KI-Charaktere, jeder in einem eigenen Chat: RepAI, der Coach, dazu Chad, Maya, Kevin, Frank und Zara. RepAI ist vom ersten Tag an dabei und Chad kommt nach deinem ersten Training dazu. Die anderen schaltest du mit Punkten frei, die du beim Training sammelst. Es sind KI-Charaktere und es bleibt rein freundschaftlich." },
+      { q: "Wer ist in der Crew?", a: "Sechs KI-Charaktere, jeder in einem eigenen Chat: RepAI, der Coach, dazu Chad, Maya, Kevin, Frank und Zara. RepAI ist vom ersten Tag an dabei und Chad kommt nach deinem ersten Training dazu. Die anderen schaltest du mit Punkten frei, die du beim Training sammelst. Es sind KI-Charaktere und es bleibt rein freundschaftlich. Wenn dir eine Nachricht unpassend vorkommt, halte sie gedrückt, um sie zu melden." },
       { q: "Wie funktioniert die Warteliste?", a: "Jeder bekommt einen Platz. Teile deinen Link und jeder Freund, der mitmacht, bringt dich 5 Plätze nach vorn. Wenn der frühe Zugang öffnet, fangen wir oben an." },
     ],
   },

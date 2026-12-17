@@ -193,7 +193,7 @@ const id: Dictionary = {
     unlocked: "Bersamamu sejak hari pertama",
     unlockAt: "Terbuka di {points} poin",
     textsTitle: "Mereka yang chat duluan.",
-    textsBody: "Sapaan, pertanyaan, reaksi atas set yang baru kamu hajar, dan banyak gosip tentang satu sama lain. Atur seberapa cerewet mereka, pasang jam tenang, atau jeda siapa saja dalam satu ketukan.",
+    textsBody: "Sapaan, pertanyaan, reaksi atas set yang baru kamu hajar, dan banyak gosip tentang satu sama lain. Atur seberapa cerewet mereka, pasang jam tenang, atau jeda siapa saja dalam satu ketukan. Mereka juga punya cerita sendiri: sebuah misteri di gym RepAI, diceritakan pesan demi pesan.",
     points: "+10 per latihan · +20 untuk minggu dengan 3 latihan · +3 per hari chat",
     members: [
       { key: "repai", name: "RepAI", vibe: "Si pelatih", bio: "Tahu setiap set yang kamu catat dan mengubahnya jadi rencana. Hangat, akurat, selalu bicara angka.", quote: "Tiga set bench terakhirmu 80 × 5, 5, 4. Istirahat 2 menit lebih lama dan angka 4 itu jadi 5." },
@@ -312,7 +312,7 @@ const id: Dictionary = {
       { q: "Apakah gratis?", a: "Ya. Semua fitur pencatatan gratis selamanya: latihan, superset, RPE, grafik, program, ukuran tubuh, dan ekspor CSV. Hanya Pelatih AI yang berbayar: $11.25/bulan atau $78.75/tahun, dan dimulai dengan uji coba gratis 7 hari." },
       { q: "Apa aku perlu akun?", a: "Tidak. Kamu bisa mencatat latihan tanpa akun. Akun hanya diperlukan untuk fitur AI dan sinkronisasi cloud." },
       { q: "Apa yang diketahui pelatih AI tentangku?", a: "Hanya yang kamu catat: latihan, rekor, data tubuh, dan targetmu. Itu dipakai untuk memberi saran yang cocok untukmu. Kami tidak pernah menjual datamu." },
-      { q: "Siapa saja krunya?", a: "Enam karakter AI, masing-masing di chat sendiri: RepAI si pelatih, Chad, Maya, Kevin, Frank, dan Zara. RepAI menemanimu sejak hari pertama dan Chad terbuka setelah latihan pertamamu; latihan terus untuk mengumpulkan poin dan membuka yang lain. Mereka karakter AI, dan hubungannya sebatas pertemanan." },
+      { q: "Siapa saja krunya?", a: "Enam karakter AI, masing-masing di chat sendiri: RepAI si pelatih, Chad, Maya, Kevin, Frank, dan Zara. RepAI menemanimu sejak hari pertama dan Chad terbuka setelah latihan pertamamu; latihan terus untuk mengumpulkan poin dan membuka yang lain. Mereka karakter AI, dan hubungannya sebatas pertemanan. Kalau ada pesan yang terasa tidak pantas, tekan dan tahan untuk melaporkannya." },
       { q: "Bagaimana cara kerja daftar tunggu?", a: "Semua orang dapat nomor antrean. Bagikan tautanmu dan setiap teman yang bergabung menaikkanmu 5 posisi. Saat akses awal dibuka, kami mulai dari atas." },
     ],
   },

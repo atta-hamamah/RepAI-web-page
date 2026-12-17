@@ -30,9 +30,14 @@ export default async function TermsPage() {
 
       <h2>2. AI features</h2>
       <p>
-        AI coaching, training plans and Workout Aura cards are generated automatically from your data and may be inaccurate, incomplete or
+        AI coaching, crew messages, training plans and Workout Aura cards are generated automatically from your data and may be inaccurate, incomplete or
         unsuitable for you. Use your own judgment and do not rely on AI output as professional advice. Workout Aura&rsquo;s
         &ldquo;roast&rdquo; personas are meant as humour.
+      </p>
+      <p>
+        The crew members are AI characters, not real people, and the stories they tell about each other are fiction. If one of their messages
+        is offensive, harmful or wrong, press and hold it in the App and choose &ldquo;Report message&rdquo;. We review reports and use them to
+        improve the characters.
       </p>
 
       <h2>3. Accounts</h2>

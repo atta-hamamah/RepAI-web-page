@@ -49,8 +49,16 @@ export default async function PrivacyPage() {
           measurements, custom exercises and training plans.
         </li>
         <li>
-          <strong>AI usage:</strong> the number of AI requests you make, so we can apply fair-use limits. We do not store your coach chat
-          conversations in our database.
+          <strong>Crew chats:</strong> the messages you exchange with the AI characters, so your chats are there on all your devices and
+          the characters can remember them. We also store your crew settings, points and unlocked characters, when you were last active, and
+          your time zone and language, so messages arrive at a sensible time.
+        </li>
+        <li>
+          <strong>Reported messages:</strong> if you report a message from an AI character, we keep a copy of that message, linked to your
+          account, so we can review it.
+        </li>
+        <li>
+          <strong>AI usage:</strong> the number of AI requests you make, so we can apply fair-use limits.
         </li>
         <li>
           <strong>Notifications:</strong> if you turn on coach reminders, your device&rsquo;s push token, time zone, language and preferred
@@ -73,16 +81,18 @@ export default async function PrivacyPage() {
       <h2>3. How we use information</h2>
       <ul>
         <li>To provide the App&rsquo;s features, including syncing and backing up your data across devices.</li>
-        <li>To generate AI coaching, training plans and Workout Aura cards based on your own training data.</li>
-        <li>To send sign-in codes, coach reminders you turned on, and waitlist emails (your spot, and a message when RepAI launches).</li>
+        <li>To generate AI coaching, crew messages, training plans and Workout Aura cards based on your own training data and chats.</li>
+        <li>To review reported AI messages and make the AI characters safer and more accurate.</li>
+        <li>To send sign-in codes, coach reminders and crew messages (you can turn them off in the App), and waitlist emails (your spot, and a message when RepAI launches).</li>
         <li>To prevent abuse, apply usage limits and keep the service secure.</li>
         <li>To understand, in aggregate, which channels bring people to the waitlist.</li>
       </ul>
 
       <h2>4. AI processing</h2>
       <p>
-        When you use AI features, the message you write and the parts of your training data needed to answer it (for example recent
-        workouts, records, body stats and your goal) are sent to OpenAI to generate a reply. OpenAI processes this data on our behalf
+        When you use AI features, the message you write, recent messages from your crew chats and the parts of your training data needed to
+        answer it (for example recent workouts, records, body stats and your goal) are sent to OpenAI to generate a reply. The same happens
+        when an AI character writes to you first. OpenAI processes this data on our behalf
         under its API terms. AI output can be wrong; see our <a href={`/${locale}/terms`}>Terms of Service</a>.
       </p>
 
@@ -113,6 +123,8 @@ export default async function PrivacyPage() {
       <h2>6. How long we keep it</h2>
       <ul>
         <li>Account and training data: until you delete your account.</li>
+        <li>Crew chats: until you clear the chat in the App or delete your account.</li>
+        <li>Copies of messages you reported: until you delete your account.</li>
         <li>Waitlist data: until RepAI has launched and we no longer need it for launch communications, or until you ask us to remove it.</li>
         <li>Purchase records: as long as Google Play and RevenueCat require for accounting and legal purposes.</li>
       </ul>

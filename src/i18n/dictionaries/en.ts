@@ -191,7 +191,7 @@ const en = {
     unlocked: "With you from day one",
     unlockAt: "Unlocks at {points} points",
     textsTitle: "They text you first.",
-    textsBody: "Check-ins, questions, a reaction to the set you just crushed, and plenty of gossip about each other. Choose how chatty they are, set quiet hours, or pause anyone in one tap.",
+    textsBody: "Check-ins, questions, a reaction to the set you just crushed, and plenty of gossip about each other. Choose how chatty they are, set quiet hours, or pause anyone in one tap. They have a story of their own too: a mystery at the RepAI Gym, told one message at a time.",
     points: "+10 per workout · +20 for a 3-workout week · +3 per day you chat",
     members: [
       { key: "repai", name: "RepAI", vibe: "The coach", bio: "Knows every set you've logged and turns it into a plan. Warm, precise, all about the numbers.", quote: "Your last three benches were 80 × 5, 5, 4. Rest 2 more minutes and that last 4 becomes a 5." },
@@ -310,7 +310,7 @@ const en = {
       { q: "Is it free?", a: "Yes. Every logging feature is free forever: workouts, supersets, RPE, charts, programs, body measurements and CSV export. Only AI Coach is paid: $11.25/month or $78.75/year, and it starts with a 7-day free trial." },
       { q: "Do I need an account?", a: "No. You can log workouts without one. An account is only needed for AI features and cloud sync." },
       { q: "What does the AI coach know about me?", a: "Only what you log: workouts, records, body stats and your goal. It uses that to give advice that fits you. We never sell your data." },
-      { q: "Who's in the crew?", a: "Six AI characters you can chat with, each in their own chat: RepAI the coach, Chad, Maya, Kevin, Frank and Zara. RepAI is with you from day one and Chad unlocks after your first workout; train to earn points and unlock the rest. They're AI characters, and they keep it friendly." },
+      { q: "Who's in the crew?", a: "Six AI characters you can chat with, each in their own chat: RepAI the coach, Chad, Maya, Kevin, Frank and Zara. RepAI is with you from day one and Chad unlocks after your first workout; train to earn points and unlock the rest. They're AI characters, and they keep it friendly. If a message ever feels wrong, press and hold it to report it." },
       { q: "How does the waitlist work?", a: "Everyone gets a spot in line. Share your link and every friend who joins moves you up 5 spots. When early access opens, we start from the top." },
     ],
   },

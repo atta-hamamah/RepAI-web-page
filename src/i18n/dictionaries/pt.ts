@@ -193,7 +193,7 @@ const pt: Dictionary = {
     unlocked: "Com você desde o primeiro dia",
     unlockAt: "Desbloqueia com {points} pontos",
     textsTitle: "Eles mandam mensagem primeiro.",
-    textsBody: "Como você está, perguntas, uma reação à série que você acabou de esmagar e muita fofoca uns dos outros. Escolha o quanto eles falam, defina horários de silêncio ou pause qualquer um com um toque.",
+    textsBody: "Como você está, perguntas, uma reação à série que você acabou de esmagar e muita fofoca uns dos outros. Escolha o quanto eles falam, defina horários de silêncio ou pause qualquer um com um toque. Eles também têm uma história própria: um mistério na academia RepAI, contado uma mensagem por vez.",
     points: "+10 por treino · +20 por semana com 3 treinos · +3 por dia de chat",
     members: [
       { key: "repai", name: "RepAI", vibe: "O coach", bio: "Conhece cada série que você registrou e transforma tudo em um plano. Gentil, preciso e movido a números.", quote: "Seus três últimos supinos: 80 × 5, 5, 4. Descanse mais 2 minutos e esse último 4 vira 5." },
@@ -312,7 +312,7 @@ const pt: Dictionary = {
       { q: "É grátis?", a: "Sim. Todos os recursos de registro são grátis para sempre: treinos, supersets, RPE, gráficos, programas, medidas corporais e exportação em CSV. Só o Coach IA é pago: $11.25/mês ou $78.75/ano, e começa com 7 dias de teste grátis." },
       { q: "Preciso de uma conta?", a: "Não. Você pode registrar treinos sem conta. Ela só é necessária para os recursos de IA e a sincronização na nuvem." },
       { q: "O que o Coach IA sabe sobre mim?", a: "Só o que você registra: treinos, recordes, dados corporais e seu objetivo. Ele usa isso para dar conselhos que combinam com você. Nunca vendemos seus dados." },
-      { q: "Quem faz parte da equipe?", a: "Seis personagens de IA, cada um no seu próprio chat: RepAI, o coach, Chad, Maya, Kevin, Frank e Zara. O RepAI está com você desde o primeiro dia e o Chad é desbloqueado depois do seu primeiro treino; treine para ganhar pontos e desbloquear os outros. São personagens de IA, e a relação é só de amizade." },
+      { q: "Quem faz parte da equipe?", a: "Seis personagens de IA, cada um no seu próprio chat: RepAI, o coach, Chad, Maya, Kevin, Frank e Zara. O RepAI está com você desde o primeiro dia e o Chad é desbloqueado depois do seu primeiro treino; treine para ganhar pontos e desbloquear os outros. São personagens de IA, e a relação é só de amizade. Se alguma mensagem parecer errada, toque e segure para denunciar." },
       { q: "Como funciona a lista de espera?", a: "Todo mundo recebe um lugar na fila. Compartilhe seu link e cada amigo que entrar faz você subir 5 posições. Quando o acesso antecipado abrir, começamos pelo topo." },
     ],
   },

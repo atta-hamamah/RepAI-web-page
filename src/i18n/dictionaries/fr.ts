@@ -193,7 +193,7 @@ const fr: Dictionary = {
     unlocked: "Avec vous dès le premier jour",
     unlockAt: "Débloqué à {points} points",
     textsTitle: "Ce sont eux qui écrivent en premier.",
-    textsBody: "Des nouvelles, des questions, une réaction à la série que vous venez d'écraser, et pas mal de potins les uns sur les autres. Choisissez la fréquence, des heures calmes, ou mettez n'importe qui en pause en un geste.",
+    textsBody: "Des nouvelles, des questions, une réaction à la série que vous venez d'écraser, et pas mal de potins les uns sur les autres. Choisissez la fréquence, des heures calmes, ou mettez n'importe qui en pause en un geste. Ils ont aussi leur propre histoire : un mystère à la salle RepAI, raconté message après message.",
     points: "+10 par séance · +20 pour une semaine à 3 séances · +3 par jour de discussion",
     members: [
       { key: "repai", name: "RepAI", vibe: "Le coach", bio: "Connaît chaque série notée et en fait un plan. Chaleureux, précis, tout en chiffres.", quote: "Tes trois derniers développés : 80 × 5, 5, 4. Repose-toi 2 minutes de plus et le 4 devient 5." },
@@ -312,7 +312,7 @@ const fr: Dictionary = {
       { q: "C'est gratuit ?", a: "Oui. Toutes les fonctions du carnet sont gratuites pour toujours : séances, supersets, RPE, courbes, programmes, mensurations et export CSV. Seul le Coach IA est payant : 11,25 $/mois ou 78,75 $/an, avec 7 jours d'essai gratuit." },
       { q: "Faut-il un compte ?", a: "Non. Vous pouvez noter vos séances sans compte. Il n'en faut un que pour les fonctions IA et la synchro cloud." },
       { q: "Que sait le coach IA de moi ?", a: "Seulement ce que vous notez : séances, records, mensurations et objectif. Il s'en sert pour des conseils adaptés. Nous ne vendons jamais vos données." },
-      { q: "Qui fait partie de la team ?", a: "Six personnages IA, chacun dans sa propre conversation : RepAI le coach, Chad, Maya, Kevin, Frank et Zara. RepAI est là dès le premier jour et Chad arrive après votre première séance ; les autres se débloquent avec les points gagnés en vous entraînant. Ce sont des personnages IA, et ils restent amicaux." },
+      { q: "Qui fait partie de la team ?", a: "Six personnages IA, chacun dans sa propre conversation : RepAI le coach, Chad, Maya, Kevin, Frank et Zara. RepAI est là dès le premier jour et Chad arrive après votre première séance ; les autres se débloquent avec les points gagnés en vous entraînant. Ce sont des personnages IA, et ils restent amicaux. Si un message vous semble déplacé, appuyez longuement dessus pour le signaler." },
       { q: "Comment marche la liste d'attente ?", a: "Chacun reçoit une place. Partagez votre lien : chaque ami inscrit vous fait gagner 5 places. À l'ouverture de l'accès anticipé, on commence par le haut." },
     ],
   },

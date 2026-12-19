@@ -350,6 +350,8 @@ const fr: Dictionary = {
       share: "Partager",
       shareText: "Je viens de rejoindre la liste d'attente RepAI : un carnet de muscu avec un coach IA qui lit vraiment vos séances. Inscris-toi avec mon lien :",
       another: "Utiliser un autre e-mail",
+      preregister: "Préinscrivez-vous sur Google Play",
+      preregisterNote: "Google Play l'installera pour vous le jour du lancement.",
     },
   },
   footer: {

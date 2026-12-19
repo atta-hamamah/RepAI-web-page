@@ -65,6 +65,16 @@ export default async function PrivacyPage() {
           reminder time.
         </li>
       </ul>
+      <h3>Usage statistics</h3>
+      <p>
+        To learn which features help and where new users come from, the App sends usage statistics to Google Analytics for Firebase:
+        which screens are opened; counts such as how many workouts were finished and how many sets and personal records they had;
+        whether a free trial or subscription was started; the answer to the one-time &ldquo;How did you hear about RepAI?&rdquo; question;
+        and the link or store campaign that led to the install. They come with a random app-instance ID, basic device information (model,
+        system version, language) and an approximate country based on your IP address. They never include what you lifted, your notes,
+        your name or your email, and we do not collect your advertising ID. You can turn usage statistics off at any time in{" "}
+        <em>Settings → Share usage statistics</em>.
+      </p>
       <h3>Purchases</h3>
       <p>
         Purchases and subscriptions are processed by Google Play. We never see your card or payment details. Our purchase provider,
@@ -115,6 +125,9 @@ export default async function PrivacyPage() {
           <strong>Expo</strong> and <strong>Firebase Cloud Messaging</strong>: delivery of push notifications.
         </li>
         <li>
+          <strong>Google Analytics for Firebase</strong>: usage statistics (see &ldquo;Usage statistics&rdquo; above).
+        </li>
+        <li>
           <strong>Our website host</strong>: serving this website.
         </li>
       </ul>
@@ -127,6 +140,7 @@ export default async function PrivacyPage() {
         <li>Copies of messages you reported: until you delete your account.</li>
         <li>Waitlist data: until RepAI has launched and we no longer need it for launch communications, or until you ask us to remove it.</li>
         <li>Purchase records: as long as Google Play and RevenueCat require for accounting and legal purposes.</li>
+        <li>Usage statistics: up to 14 months, then deleted by Google Analytics.</li>
       </ul>
 
       <h2>7. Your choices and rights</h2>
@@ -138,6 +152,9 @@ export default async function PrivacyPage() {
         </li>
         <li>
           <strong>Export your data:</strong> you can export all sets to CSV from the App.
+        </li>
+        <li>
+          <strong>Turn off usage statistics:</strong> in the App, go to <em>Settings → Share usage statistics</em>.
         </li>
         <li>
           <strong>Leave the waitlist, or ask for access, correction or deletion:</strong> email <a href={`mailto:${email}`}>{email}</a>.

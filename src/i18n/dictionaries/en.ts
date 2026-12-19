@@ -348,6 +348,8 @@ const en = {
       share: "Share",
       shareText: "I just joined the RepAI waitlist: a gym log with an AI coach that actually reads your workouts. Join with my link:",
       another: "Use a different email",
+      preregister: "Pre-register on Google Play",
+      preregisterNote: "Google Play installs it for you on launch day.",
     },
   },
   footer: {

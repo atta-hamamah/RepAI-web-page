@@ -350,6 +350,8 @@ const es: Dictionary = {
       share: "Compartir",
       shareText: "Me acabo de unir a la lista de espera de RepAI: un registro de gym con un coach IA que de verdad lee tus entrenamientos. Únete con mi enlace:",
       another: "Usar otro email",
+      preregister: "Prerregístrate en Google Play",
+      preregisterNote: "Google Play la instala por ti el día del lanzamiento.",
     },
   },
   footer: {

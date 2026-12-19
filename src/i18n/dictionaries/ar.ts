@@ -350,6 +350,8 @@ const ar: Dictionary = {
       share: "شارك",
       shareText: "انضممت لقائمة انتظار RepAI: سجل جيم مع مدرب ذكي يقرأ تمارينك فعلًا. انضم عبر رابطي:",
       another: "استخدم بريدًا آخر",
+      preregister: "سجّل مسبقًا على Google Play",
+      preregisterNote: "سيثبّته Google Play لك تلقائيًا يوم الإطلاق.",
     },
   },
   footer: {

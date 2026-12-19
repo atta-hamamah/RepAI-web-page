@@ -350,6 +350,8 @@ const id: Dictionary = {
       share: "Bagikan",
       shareText: "Aku baru gabung daftar tunggu RepAI: catatan latihan dengan pelatih AI yang benar-benar membaca latihanmu. Gabung lewat tautanku:",
       another: "Pakai email lain",
+      preregister: "Pra-daftar di Google Play",
+      preregisterNote: "Google Play akan memasangnya untukmu di hari peluncuran.",
     },
   },
   footer: {

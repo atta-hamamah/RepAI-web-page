@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { ArrowRight, Check, Copy, Loader2, Share2, Smartphone } from "lucide-react";
 import { useWaitlist } from "./WaitlistProvider";
 import { shareUrl, type Platform } from "@/lib/waitlist";
+import { playUrl, site } from "@/lib/site";
 import type { Dictionary } from "@/i18n/dictionaries/en";
 
 type JoinCopy = Dictionary["join"];
@@ -172,6 +173,21 @@ function WaitlistSuccess({ t, locale, compact }: { t: JoinCopy; locale: string; 
           <p className="text-xs text-faint">{fill(t.success.of, { total: entry.total.toLocaleString("en-US") })}</p>
         </div>
       </div>
+
+      {site.preregistration && !site.launched && (
+        <div className="mt-5">
+          <a
+            href={playUrl("waitlist", "waitlist")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary w-full justify-center"
+          >
+            <Smartphone className="size-4" aria-hidden />
+            {t.success.preregister}
+          </a>
+          <p className="mt-2 text-center text-xs text-faint">{t.success.preregisterNote}</p>
+        </div>
+      )}
 
       <div className="mt-5 flex items-center gap-2 rounded-2xl border border-line bg-surface-2/70 p-1.5 ps-4">
         <span className="min-w-0 flex-1 truncate font-mono text-sm text-sky" dir="ltr">

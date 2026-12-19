@@ -350,6 +350,8 @@ const ko: Dictionary = {
       share: "공유",
       shareText: "방금 RepAI 대기자 명단에 등록했어요. 내 운동을 진짜로 읽어 주는 AI 코치가 있는 운동 기록 앱이에요. 제 링크로 함께해요:",
       another: "다른 이메일 사용",
+      preregister: "Google Play에서 사전 등록",
+      preregisterNote: "출시일에 Google Play가 자동으로 설치해 줘요.",
     },
   },
   footer: {

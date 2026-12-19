@@ -350,6 +350,8 @@ const hi: Dictionary = {
       share: "शेयर करें",
       shareText: "मैंने RepAI की वेटलिस्ट जॉइन कर ली है:एक जिम लॉग जिसका AI कोच सच में आपके वर्कआउट पढ़ता है। मेरे लिंक से जुड़ें:",
       another: "दूसरा ईमेल इस्तेमाल करें",
+      preregister: "Google Play पर प्री-रजिस्टर करें",
+      preregisterNote: "लॉन्च के दिन Google Play इसे आपके लिए अपने-आप इंस्टॉल कर देगा।",
     },
   },
   footer: {

@@ -350,6 +350,8 @@ const ja: Dictionary = {
       share: "シェア",
       shareText: "RepAIに先行登録しました！ワークアウトを本当に読んでくれるAIコーチつきの筋トレ記録アプリです。このリンクから参加してね：",
       another: "別のメールアドレスを使う",
+      preregister: "Google Playで事前登録",
+      preregisterNote: "リリース日にGoogle Playが自動でインストールします。",
     },
   },
   footer: {

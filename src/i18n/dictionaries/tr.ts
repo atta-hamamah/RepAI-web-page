@@ -350,6 +350,8 @@ const tr: Dictionary = {
       share: "Paylaş",
       shareText: "RepAI bekleme listesine katıldım: antrenmanlarını gerçekten okuyan bir AI koçu olan antrenman günlüğü. Bağlantımla katıl:",
       another: "Başka bir e-posta kullan",
+      preregister: "Google Play'de ön kayıt ol",
+      preregisterNote: "Google Play çıkış gününde uygulamayı senin için yükler.",
     },
   },
   footer: {

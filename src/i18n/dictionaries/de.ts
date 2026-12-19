@@ -350,6 +350,8 @@ const de: Dictionary = {
       share: "Teilen",
       shareText: "Ich stehe auf der Warteliste für RepAI: ein Trainingstagebuch mit KI-Coach, der deine Trainings wirklich liest. Mach über meinen Link mit:",
       another: "Andere E-Mail verwenden",
+      preregister: "Bei Google Play vorregistrieren",
+      preregisterNote: "Google Play installiert die App am Starttag automatisch für dich.",
     },
   },
   footer: {

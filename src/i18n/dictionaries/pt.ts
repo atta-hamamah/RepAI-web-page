@@ -294,7 +294,7 @@ const pt: Dictionary = {
         name: "Coach IA",
         price: "$11.25",
         cadence: "/mês",
-        yearly: "ou $78.75/ano. Economize 41%.",
+        yearly: "ou $87.75/ano. Economize 35%.",
         desc: "Tudo do plano Grátis, mais um coach que conhece seus dados. Teste grátis por 7 dias.",
         features: ["Tudo do plano Grátis", "Chat com 6 personagens de IA", "Planos de treino com IA", "Cartões Workout Aura", "Lembretes e mensagens da equipe", "Sincronização e backup na nuvem"],
       },
@@ -309,7 +309,7 @@ const pt: Dictionary = {
     items: [
       { q: "Quando o RepAI será lançado?", a: "Em breve. O RepAI terminou a fase de testes no Google Play e estamos acertando os últimos detalhes. Entre na lista de espera e você será um dos primeiros a saber." },
       { q: "Tem para iPhone?", a: "Primeiro o Android. O app também foi feito para iOS: escolha iPhone ao entrar na lista e avisaremos por e-mail quando estiver pronto." },
-      { q: "É grátis?", a: "Sim. Todos os recursos de registro são grátis para sempre: treinos, supersets, RPE, gráficos, programas, medidas corporais e exportação em CSV. Só o Coach IA é pago: $11.25/mês ou $78.75/ano, e começa com 7 dias de teste grátis." },
+      { q: "É grátis?", a: "Sim. Todos os recursos de registro são grátis para sempre: treinos, supersets, RPE, gráficos, programas, medidas corporais e exportação em CSV. Só o Coach IA é pago: $11.25/mês ou $87.75/ano, e começa com 7 dias de teste grátis." },
       { q: "Preciso de uma conta?", a: "Não. Você pode registrar treinos sem conta. Ela só é necessária para os recursos de IA e a sincronização na nuvem." },
       { q: "O que o Coach IA sabe sobre mim?", a: "Só o que você registra: treinos, recordes, dados corporais e seu objetivo. Ele usa isso para dar conselhos que combinam com você. Nunca vendemos seus dados." },
       { q: "Quem faz parte da equipe?", a: "Seis personagens de IA, cada um no seu próprio chat: RepAI, o coach, Chad, Maya, Kevin, Frank e Zara. O RepAI está com você desde o primeiro dia e o Chad é desbloqueado depois do seu primeiro treino; treine para ganhar pontos e desbloquear os outros. São personagens de IA, e a relação é só de amizade. Se alguma mensagem parecer errada, toque e segure para denunciar." },

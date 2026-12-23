@@ -294,7 +294,7 @@ const id: Dictionary = {
         name: "Pelatih AI",
         price: "$11.25",
         cadence: "/bulan",
-        yearly: "atau $78.75/tahun. Hemat 41%.",
+        yearly: "atau $87.75/tahun. Hemat 35%.",
         desc: "Semua yang ada di Gratis, plus pelatih yang paham datamu. Coba gratis 7 hari.",
         features: ["Semua yang ada di Gratis", "Chat dengan 6 karakter AI", "Rencana latihan AI", "Kartu Workout Aura", "Pengingat dan pesan kru", "Sinkronisasi & cadangan cloud"],
       },
@@ -309,7 +309,7 @@ const id: Dictionary = {
     items: [
       { q: "Kapan RepAI diluncurkan?", a: "Segera. RepAI sudah menyelesaikan tahap pengujian di Google Play dan kami sedang merapikan detail terakhir. Gabung daftar tunggu dan kamu jadi yang pertama tahu." },
       { q: "Ada di iPhone?", a: "Android lebih dulu. Aplikasinya juga dibuat untuk iOS, jadi pilih iPhone saat bergabung dan kami akan mengirim email saat sudah siap." },
-      { q: "Apakah gratis?", a: "Ya. Semua fitur pencatatan gratis selamanya: latihan, superset, RPE, grafik, program, ukuran tubuh, dan ekspor CSV. Hanya Pelatih AI yang berbayar: $11.25/bulan atau $78.75/tahun, dan dimulai dengan uji coba gratis 7 hari." },
+      { q: "Apakah gratis?", a: "Ya. Semua fitur pencatatan gratis selamanya: latihan, superset, RPE, grafik, program, ukuran tubuh, dan ekspor CSV. Hanya Pelatih AI yang berbayar: $11.25/bulan atau $87.75/tahun, dan dimulai dengan uji coba gratis 7 hari." },
       { q: "Apa aku perlu akun?", a: "Tidak. Kamu bisa mencatat latihan tanpa akun. Akun hanya diperlukan untuk fitur AI dan sinkronisasi cloud." },
       { q: "Apa yang diketahui pelatih AI tentangku?", a: "Hanya yang kamu catat: latihan, rekor, data tubuh, dan targetmu. Itu dipakai untuk memberi saran yang cocok untukmu. Kami tidak pernah menjual datamu." },
       { q: "Siapa saja krunya?", a: "Enam karakter AI, masing-masing di chat sendiri: RepAI si pelatih, Chad, Maya, Kevin, Frank, dan Zara. RepAI menemanimu sejak hari pertama dan Chad terbuka setelah latihan pertamamu; latihan terus untuk mengumpulkan poin dan membuka yang lain. Mereka karakter AI, dan hubungannya sebatas pertemanan. Kalau ada pesan yang terasa tidak pantas, tekan dan tahan untuk melaporkannya." },

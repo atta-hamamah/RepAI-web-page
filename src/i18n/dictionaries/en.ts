@@ -292,7 +292,7 @@ const en = {
         name: "AI Coach",
         price: "$11.25",
         cadence: "/month",
-        yearly: "or $78.75/year. Save 41%.",
+        yearly: "or $87.75/year. Save 35%.",
         desc: "Everything in Free, plus a coach that knows your data. Try it free for 7 days.",
         features: ["Everything in Free", "Chat with 6 AI characters", "AI training plans", "Workout Aura cards", "Reminders and crew messages", "Cloud sync and backup"],
       },
@@ -307,7 +307,7 @@ const en = {
     items: [
       { q: "When does RepAI launch?", a: "Soon. RepAI has finished its testing phase on Google Play and we're polishing the last details. Join the waitlist and you'll be the first to know." },
       { q: "Is it on iPhone?", a: "Android comes first. The app is built for iOS too, so pick iPhone when you join and we'll email you when it's ready." },
-      { q: "Is it free?", a: "Yes. Every logging feature is free forever: workouts, supersets, RPE, charts, programs, body measurements and CSV export. Only AI Coach is paid: $11.25/month or $78.75/year, and it starts with a 7-day free trial." },
+      { q: "Is it free?", a: "Yes. Every logging feature is free forever: workouts, supersets, RPE, charts, programs, body measurements and CSV export. Only AI Coach is paid: $11.25/month or $87.75/year, and it starts with a 7-day free trial." },
       { q: "Do I need an account?", a: "No. You can log workouts without one. An account is only needed for AI features and cloud sync." },
       { q: "What does the AI coach know about me?", a: "Only what you log: workouts, records, body stats and your goal. It uses that to give advice that fits you. We never sell your data." },
       { q: "Who's in the crew?", a: "Six AI characters you can chat with, each in their own chat: RepAI the coach, Chad, Maya, Kevin, Frank and Zara. RepAI is with you from day one and Chad unlocks after your first workout; train to earn points and unlock the rest. They're AI characters, and they keep it friendly. If a message ever feels wrong, press and hold it to report it." },

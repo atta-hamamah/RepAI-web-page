@@ -294,7 +294,7 @@ const es: Dictionary = {
         name: "Coach IA",
         price: "$11.25",
         cadence: "/mes",
-        yearly: "o $78.75/año. Ahorra un 41%.",
+        yearly: "o $87.75/año. Ahorra un 35%.",
         desc: "Todo lo de Gratis, más un coach que conoce tus datos. Pruébalo gratis 7 días.",
         features: ["Todo lo de Gratis", "Chat con 6 personajes con IA", "Planes con IA", "Tarjetas Workout Aura", "Avisos y mensajes del equipo", "Sincronización y copia en la nube"],
       },
@@ -309,7 +309,7 @@ const es: Dictionary = {
     items: [
       { q: "¿Cuándo sale RepAI?", a: "Muy pronto. RepAI terminó su fase de pruebas en Google Play y estamos puliendo los últimos detalles. Únete a la lista y serás de los primeros en saberlo." },
       { q: "¿Está en iPhone?", a: "Primero Android. La app también está hecha para iOS: elige iPhone al apuntarte y te escribiremos cuando esté lista." },
-      { q: "¿Es gratis?", a: "Sí. Todas las funciones de registro son gratis para siempre: entrenamientos, superseries, RPE, gráficas, programas, medidas corporales y exportar a CSV. Solo el Coach IA es de pago: $11.25/mes o $78.75/año, y empieza con 7 días de prueba gratis." },
+      { q: "¿Es gratis?", a: "Sí. Todas las funciones de registro son gratis para siempre: entrenamientos, superseries, RPE, gráficas, programas, medidas corporales y exportar a CSV. Solo el Coach IA es de pago: $11.25/mes o $87.75/año, y empieza con 7 días de prueba gratis." },
       { q: "¿Necesito una cuenta?", a: "No. Puedes registrar entrenamientos sin cuenta. Solo la necesitas para las funciones de IA y la sincronización en la nube." },
       { q: "¿Qué sabe de mí el coach IA?", a: "Solo lo que registras: entrenamientos, récords, medidas y tu objetivo. Lo usa para darte consejos a tu medida. Nunca vendemos tus datos." },
       { q: "¿Quién está en el equipo?", a: "Seis personajes con IA, cada uno en su propio chat: RepAI el entrenador, Chad, Maya, Kevin, Frank y Zara. RepAI está contigo desde el primer día y Chad llega tras tu primer entreno; el resto se desbloquea con los puntos que ganas entrenando. Son personajes de IA y mantienen una relación amistosa. Si algún mensaje no te parece bien, mantenlo pulsado para reportarlo." },

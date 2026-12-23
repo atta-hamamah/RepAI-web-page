@@ -294,7 +294,7 @@ const tr: Dictionary = {
         name: "AI Koç",
         price: "$11.25",
         cadence: "/ay",
-        yearly: "veya $78.75/yıl. %41 tasarruf.",
+        yearly: "veya $87.75/yıl. %35 tasarruf.",
         desc: "Ücretsiz plandaki her şey ve verilerini tanıyan bir koç. 7 gün ücretsiz dene.",
         features: ["Ücretsiz plandaki her şey", "6 AI karakterle sohbet", "AI antrenman planları", "Workout Aura kartları", "Hatırlatmalar ve ekip mesajları", "Bulut eşitleme ve yedek"],
       },
@@ -309,7 +309,7 @@ const tr: Dictionary = {
     items: [
       { q: "RepAI ne zaman çıkıyor?", a: "Yakında. RepAI, Google Play'deki test aşamasını tamamladı, son ayrıntıları düzeltiyoruz. Bekleme listesine katıl, ilk öğrenen sen ol." },
       { q: "iPhone'da var mı?", a: "Önce Android. Uygulama iOS için de geliştirildi; katılırken iPhone'u seç, hazır olunca sana e-posta gönderelim." },
-      { q: "Ücretsiz mi?", a: "Evet. Tüm kayıt özellikleri sonsuza dek ücretsiz: antrenmanlar, süpersetler, RPE, grafikler, programlar, vücut ölçüleri ve CSV dışa aktarma. Yalnızca AI Koç ücretli: $11.25/ay veya $78.75/yıl ve 7 günlük ücretsiz denemeyle başlar." },
+      { q: "Ücretsiz mi?", a: "Evet. Tüm kayıt özellikleri sonsuza dek ücretsiz: antrenmanlar, süpersetler, RPE, grafikler, programlar, vücut ölçüleri ve CSV dışa aktarma. Yalnızca AI Koç ücretli: $11.25/ay veya $87.75/yıl ve 7 günlük ücretsiz denemeyle başlar." },
       { q: "Hesap açmam gerekiyor mu?", a: "Hayır. Hesap olmadan antrenman kaydedebilirsin. Hesap yalnızca AI özellikleri ve bulut eşitleme için gerekir." },
       { q: "AI koç hakkımda ne biliyor?", a: "Yalnızca kaydettiklerini: antrenmanlar, rekorlar, vücut bilgileri ve hedefin. Bunları sana uygun tavsiye vermek için kullanır. Verilerini asla satmayız." },
       { q: "Ekipte kimler var?", a: "Her biri kendi sohbetinde altı AI karakter: koç RepAI, Chad, Maya, Kevin, Frank ve Zara. RepAI ilk günden yanında, Chad ilk antrenmanından sonra açılır; diğerlerini antrenman yaparak kazandığın puanlarla açarsın. Hepsi AI karakter ve ilişki arkadaşlıktan ibaret. Bir mesaj sana yanlış gelirse basılı tutup bildirebilirsin." },

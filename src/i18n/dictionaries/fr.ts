@@ -294,7 +294,7 @@ const fr: Dictionary = {
         name: "Coach IA",
         price: "11,25 $",
         cadence: "/mois",
-        yearly: "ou 78,75 $/an, soit 41 % d'économie.",
+        yearly: "ou 87,75 $/an, soit 35 % d'économie.",
         desc: "Tout le Gratuit, plus un coach qui connaît vos données. 7 jours d'essai gratuit.",
         features: ["Tout le Gratuit", "Discuter avec 6 personnages IA", "Programmes IA", "Cartes Workout Aura", "Rappels et messages de la team", "Synchro et sauvegarde cloud"],
       },
@@ -309,7 +309,7 @@ const fr: Dictionary = {
     items: [
       { q: "Quand sort RepAI ?", a: "Bientôt. RepAI a terminé sa phase de test sur Google Play et nous peaufinons les derniers détails. Rejoignez la liste pour être les premiers informés." },
       { q: "Et sur iPhone ?", a: "Android d'abord. L'appli est aussi prête pour iOS : choisissez iPhone à l'inscription et nous vous écrirons dès qu'elle sera disponible." },
-      { q: "C'est gratuit ?", a: "Oui. Toutes les fonctions du carnet sont gratuites pour toujours : séances, supersets, RPE, courbes, programmes, mensurations et export CSV. Seul le Coach IA est payant : 11,25 $/mois ou 78,75 $/an, avec 7 jours d'essai gratuit." },
+      { q: "C'est gratuit ?", a: "Oui. Toutes les fonctions du carnet sont gratuites pour toujours : séances, supersets, RPE, courbes, programmes, mensurations et export CSV. Seul le Coach IA est payant : 11,25 $/mois ou 87,75 $/an, avec 7 jours d'essai gratuit." },
       { q: "Faut-il un compte ?", a: "Non. Vous pouvez noter vos séances sans compte. Il n'en faut un que pour les fonctions IA et la synchro cloud." },
       { q: "Que sait le coach IA de moi ?", a: "Seulement ce que vous notez : séances, records, mensurations et objectif. Il s'en sert pour des conseils adaptés. Nous ne vendons jamais vos données." },
       { q: "Qui fait partie de la team ?", a: "Six personnages IA, chacun dans sa propre conversation : RepAI le coach, Chad, Maya, Kevin, Frank et Zara. RepAI est là dès le premier jour et Chad arrive après votre première séance ; les autres se débloquent avec les points gagnés en vous entraînant. Ce sont des personnages IA, et ils restent amicaux. Si un message vous semble déplacé, appuyez longuement dessus pour le signaler." },

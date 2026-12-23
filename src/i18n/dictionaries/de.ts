@@ -294,7 +294,7 @@ const de: Dictionary = {
         name: "KI-Coach",
         price: "$11.25",
         cadence: "/Monat",
-        yearly: "oder $78.75/Jahr. 41 % sparen.",
+        yearly: "oder $87.75/Jahr. 35 % sparen.",
         desc: "Alles aus Gratis, plus ein Coach, der deine Daten kennt. 7 Tage kostenlos testen.",
         features: ["Alles aus Gratis", "Chat mit 6 KI-Charakteren", "KI-Trainingspläne", "Workout-Aura-Karten", "Erinnerungen und Crew-Nachrichten", "Cloud-Sync und Backup"],
       },
@@ -309,7 +309,7 @@ const de: Dictionary = {
     items: [
       { q: "Wann startet RepAI?", a: "Bald. RepAI hat die Testphase bei Google Play abgeschlossen und wir feilen an den letzten Details. Komm auf die Warteliste und du erfährst es als Erstes." },
       { q: "Gibt es die App fürs iPhone?", a: "Android kommt zuerst. Die App ist auch für iOS gebaut: Wähl beim Eintragen iPhone und wir mailen dir, sobald sie bereit ist." },
-      { q: "Ist die App kostenlos?", a: "Ja. Alle Funktionen zum Eintragen sind für immer gratis: Trainings, Supersätze, RPE, Diagramme, Programme, Körpermaße und CSV-Export. Nur der KI-Coach kostet etwas: $11.25/Monat oder $78.75/Jahr, und er startet mit einer 7-tägigen kostenlosen Testphase." },
+      { q: "Ist die App kostenlos?", a: "Ja. Alle Funktionen zum Eintragen sind für immer gratis: Trainings, Supersätze, RPE, Diagramme, Programme, Körpermaße und CSV-Export. Nur der KI-Coach kostet etwas: $11.25/Monat oder $87.75/Jahr, und er startet mit einer 7-tägigen kostenlosen Testphase." },
       { q: "Brauche ich ein Konto?", a: "Nein. Trainings kannst du ohne Konto eintragen. Du brauchst es nur für KI-Funktionen und Cloud-Sync." },
       { q: "Was weiß der KI-Coach über mich?", a: "Nur, was du einträgst: Trainings, Rekorde, Körperdaten und dein Ziel. Damit gibt er dir passende Tipps. Wir verkaufen deine Daten niemals." },
       { q: "Wer ist in der Crew?", a: "Sechs KI-Charaktere, jeder in einem eigenen Chat: RepAI, der Coach, dazu Chad, Maya, Kevin, Frank und Zara. RepAI ist vom ersten Tag an dabei und Chad kommt nach deinem ersten Training dazu. Die anderen schaltest du mit Punkten frei, die du beim Training sammelst. Es sind KI-Charaktere und es bleibt rein freundschaftlich. Wenn dir eine Nachricht unpassend vorkommt, halte sie gedrückt, um sie zu melden." },

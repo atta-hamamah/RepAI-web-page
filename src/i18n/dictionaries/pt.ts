@@ -99,6 +99,8 @@ const pt: Dictionary = {
   marquee: [
     "Séries em dois toques",
     "Coach IA",
+    "Mensagens de voz",
+    "Pergunte com foto",
     "Planos automáticos",
     "Detecção de recordes",
     "Workout Aura",
@@ -127,7 +129,7 @@ const pt: Dictionary = {
         titleA: "Pergunte qualquer coisa.",
         titleB: "Seu coach leu cada rep.",
         body: "O Coach RepAI vê todo o seu histórico, recordes e dados corporais, então o conselho é para você, não para um atleta médio. Platôs, execução, alimentação, o que treinar hoje.",
-        bullets: ["Conhece seus números reais", "Percebe platôs cedo", "Responde no seu idioma"],
+        bullets: ["Conhece seus números reais", "Percebe platôs cedo", "Responde no seu idioma", "Entende mensagens de voz e fotos"],
       },
       {
         key: "plan",
@@ -252,6 +254,8 @@ const pt: Dictionary = {
     titleA: "Feito por quem treina.",
     titleB: "Completo para cada sessão.",
     items: {
+      media: { title: "Fale com ele. Mostre pra ele.", body: "Mande uma mensagem de voz entre as séries, ou tire foto de um aparelho ou de uma refeição. O coach responde com dicas, animações dos exercícios e gráficos do seu progresso." },
+      coachPick: { title: "Escolha quem te treina", body: "RepAI por padrão, qualquer personagem que você desbloqueou ou um coach surpresa a cada treino." },
       progress: { title: "Gráficos de progresso", body: "Peso máximo, volume e melhor série de cada exercício, em qualquer período." },
       programs: { title: "Programas prontos", body: "Do iniciante ao avançado, para força, massa, condicionamento ou perda de gordura." },
       library: { title: "Biblioteca animada", body: "Demonstrações e grupos musculares de cada exercício, além dos seus próprios." },
@@ -270,6 +274,9 @@ const pt: Dictionary = {
       { who: "Maya", text: "Noite ruim? Pega leve hoje. Caminhada também conta. 🌿" },
     ],
     mock: {
+      voice: "Fiz 80 kg por 8. Aumento?",
+      photoReply: "Puxada alta. Puxe até a parte de cima do peito e volte devagar.",
+      random: "Aleatório",
       measures: ["Peito", "Cintura", "Bíceps", "Gordura corporal"],
       workouts: ["Empurrar · 62 séries", "Perna · 48 séries", "Puxar · 55 séries"],
       programs: ["5×5", "PPL", "Superior/Inferior", "Corpo todo", "Hipertrofia", "Perda de gordura"],
@@ -296,7 +303,7 @@ const pt: Dictionary = {
         cadence: "/mês",
         yearly: "ou $87.75/ano. Economize 35%.",
         desc: "Tudo do plano Grátis, mais um coach que conhece seus dados. Teste grátis por 7 dias.",
-        features: ["Tudo do plano Grátis", "Chat com 6 personagens de IA", "Planos de treino com IA", "Cartões Workout Aura", "Lembretes e mensagens da equipe", "Sincronização e backup na nuvem"],
+        features: ["Tudo do plano Grátis", "Chat com 6 personagens de IA", "Mensagens de voz e fotos", "Escolha o coach do seu treino", "Planos de treino com IA", "Cartões Workout Aura", "Lembretes e mensagens da equipe", "Sincronização e backup na nuvem"],
       },
     ],
     popular: "O mais completo",
@@ -313,6 +320,7 @@ const pt: Dictionary = {
       { q: "Preciso de uma conta?", a: "Não. Você pode registrar treinos sem conta. Ela só é necessária para os recursos de IA e a sincronização na nuvem." },
       { q: "O que o Coach IA sabe sobre mim?", a: "Só o que você registra: treinos, recordes, dados corporais e seu objetivo. Ele usa isso para dar conselhos que combinam com você. Nunca vendemos seus dados." },
       { q: "Quem faz parte da equipe?", a: "Seis personagens de IA, cada um no seu próprio chat: RepAI, o coach, Chad, Maya, Kevin, Frank e Zara. O RepAI está com você desde o primeiro dia e o Chad é desbloqueado depois do seu primeiro treino; treine para ganhar pontos e desbloquear os outros. São personagens de IA, e a relação é só de amizade. Se alguma mensagem parecer errada, toque e segure para denunciar." },
+      { q: "Posso enviar mensagens de voz e fotos?", a: "Sim, com o Coach IA. Fale em vez de digitar, até um minuto por mensagem, ou envie a foto de um aparelho, de uma refeição ou da sua academia. O coach responde por escrito e pode mostrar a animação do exercício ou um gráfico do seu progresso. Há limites de uso justo: até 20 mensagens de voz e 10 fotos por dia, menos durante o teste grátis. As gravações viram texto e nunca são guardadas." },
       { q: "Como funciona a lista de espera?", a: "Todo mundo recebe um lugar na fila. Compartilhe seu link e cada amigo que entrar faz você subir 5 posições. Quando o acesso antecipado abrir, começamos pelo topo." },
     ],
   },

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowDown, ArrowUp, Bell, Check, FileSpreadsheet, Link2, Smartphone, WifiOff } from "lucide-react";
+import { ArrowDown, ArrowUp, Bell, Check, Dices, Dumbbell, FileSpreadsheet, Link2, Mic, Smartphone, WifiOff } from "lucide-react";
 import { SectionHeading } from "../ui/SectionHeading";
 import { Reveal } from "../ui/Reveal";
 import { HelloCycler, ProgressChart } from "./FeatureBits";
@@ -20,13 +20,62 @@ function Tile({ title, body, children, className = "", delay = 0 }: { title: str
   );
 }
 
-export function Features({ t }: { t: F }) {
+/** Heights (%) of a voice message's sound bars. */
+const VOICE_BARS = [30, 55, 80, 45, 95, 60, 35, 70, 100, 65, 40, 75, 50, 85, 55, 30, 60, 90, 45, 25];
+/** The avatars the characters have in the app. */
+const COACH_EMOJI: Record<string, string> = { repai: "✨", chad: "🔥", maya: "🌿", kevin: "🛋️", frank: "🧔", zara: "⚡" };
+
+export function Features({ t, crew }: { t: F; crew: Dictionary["crew"]["members"] }) {
   const it = t.items;
   return (
     <section id="features" className="relative py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading eyebrow={t.eyebrow} titleA={t.titleA} titleB={t.titleB} />
         <div className="mt-14 grid gap-4 md:grid-cols-6">
+          <Tile title={it.media.title} body={it.media.body} className="md:col-span-3">
+            <div className="flex h-full flex-col justify-center gap-2.5">
+              <div className="ms-auto flex max-w-[85%] items-center gap-3 rounded-2xl rounded-ee-md bg-sky/15 px-3.5 py-2.5">
+                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-sky text-bg">
+                  <Mic className="size-3.5" aria-hidden />
+                </span>
+                <div className="min-w-0">
+                  <div className="flex h-4 items-center gap-[3px]" dir="ltr" aria-hidden>
+                    {VOICE_BARS.map((h, i) => (
+                      <span key={i} className="w-[3px] rounded-full bg-sky/70" style={{ height: `${h}%` }} />
+                    ))}
+                  </div>
+                  <p className="mt-1 text-xs text-muted">{t.mock.voice}</p>
+                </div>
+              </div>
+              <div className="flex max-w-[92%] items-center gap-3 rounded-2xl rounded-es-md border border-line bg-surface-2/90 p-2.5">
+                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-amber/15 text-amber">
+                  <Dumbbell className="size-5" aria-hidden />
+                </span>
+                <p className="text-xs leading-snug text-muted">{t.mock.photoReply}</p>
+              </div>
+            </div>
+          </Tile>
+
+          <Tile title={it.coachPick.title} body={it.coachPick.body} className="md:col-span-3" delay={0.05}>
+            <div className="flex h-full flex-wrap content-center justify-center gap-2.5">
+              {crew.map((m, i) => (
+                <span
+                  key={m.key}
+                  className={`flex items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-medium ${
+                    i === 1 ? "border-orange/60 bg-orange/15 text-orange" : "border-line bg-surface-2/80 text-muted"
+                  }`}
+                >
+                  <span aria-hidden>{COACH_EMOJI[m.key] ?? "✨"}</span>
+                  {m.name}
+                </span>
+              ))}
+              <span className="flex items-center gap-2 rounded-full border border-dashed border-line-strong px-3.5 py-2 text-sm font-medium text-muted">
+                <Dices className="size-4" aria-hidden />
+                {t.mock.random}
+              </span>
+            </div>
+          </Tile>
+
           <Tile title={it.progress.title} body={it.progress.body} className="md:col-span-4">
             <ProgressChart />
             <div className="absolute end-0 top-0 rounded-xl border border-line bg-surface-2/80 px-3 py-2 text-xs backdrop-blur" dir="ltr">

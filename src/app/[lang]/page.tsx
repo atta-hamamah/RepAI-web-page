@@ -27,7 +27,7 @@ export default async function Home() {
         <Story t={t.story} phone={t.phone} />
         <Crew t={t.crew} />
         <AuraSection t={t.aura} />
-        <Features t={t.features} />
+        <Features t={t.features} crew={t.crew.members} />
         <Pricing t={t.pricing} getApp={t.nav.getApp} />
         <Faq t={t.faq} />
         <Join t={t} locale={locale} />

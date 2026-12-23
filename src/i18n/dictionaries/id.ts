@@ -99,6 +99,8 @@ const id: Dictionary = {
   marquee: [
     "Catat set dua ketukan",
     "Pelatih AI",
+    "Pesan suara",
+    "Tanya lewat foto",
     "Rencana otomatis",
     "Deteksi rekor",
     "Workout Aura",
@@ -127,7 +129,7 @@ const id: Dictionary = {
         titleA: "Tanya apa saja.",
         titleB: "Pelatihmu hafal setiap rep.",
         body: "Pelatih RepAI melihat seluruh riwayat, rekor, dan data tubuhmu, jadi sarannya tentang kamu, bukan orang rata-rata. Plateau, teknik, makanan, latihan apa hari ini.",
-        bullets: ["Tahu angkamu yang sebenarnya", "Mendeteksi plateau lebih awal", "Menjawab dalam bahasamu"],
+        bullets: ["Tahu angkamu yang sebenarnya", "Mendeteksi plateau lebih awal", "Menjawab dalam bahasamu", "Paham pesan suara dan foto"],
       },
       {
         key: "plan",
@@ -252,6 +254,8 @@ const id: Dictionary = {
     titleA: "Dibuat oleh pegiat gym.",
     titleB: "Lengkap untuk setiap sesi.",
     items: {
+      media: { title: "Bicara. Atau tunjukkan.", body: "Kirim pesan suara di antara set, atau foto alat gym atau makananmu. Pelatihmu menjawab dengan saran, animasi latihan, dan grafik progresmu sendiri." },
+      coachPick: { title: "Pilih pelatihmu", body: "RepAI secara default, karakter mana pun yang sudah kamu buka, atau pelatih kejutan di setiap latihan." },
       progress: { title: "Grafik progres", body: "Berat maksimal, volume, dan set terbaik untuk setiap latihan, di rentang waktu mana pun." },
       programs: { title: "Program siap pakai", body: "Dari pemula sampai mahir, untuk kekuatan, otot, kebugaran, atau bakar lemak." },
       library: { title: "Pustaka latihan animasi", body: "Demo dan kelompok otot untuk setiap gerakan, plus latihan buatanmu sendiri." },
@@ -270,6 +274,9 @@ const id: Dictionary = {
       { who: "Maya", text: "Tidur kurang nyenyak? Santai dulu hari ini. Jalan kaki juga dihitung. 🌿" },
     ],
     mock: {
+      voice: "Barusan 80 kg 8 rep. Naik?",
+      photoReply: "Lat pulldown. Tarik ke dada atas, kembali pelan-pelan.",
+      random: "Acak",
       measures: ["Dada", "Pinggang", "Bisep", "Lemak tubuh"],
       workouts: ["Push Day · 62 set", "Hari Kaki · 48 set", "Pull Day · 55 set"],
       programs: ["5×5", "PPL", "Upper/Lower", "Full body", "Hipertrofi", "Bakar lemak"],
@@ -296,7 +303,7 @@ const id: Dictionary = {
         cadence: "/bulan",
         yearly: "atau $87.75/tahun. Hemat 35%.",
         desc: "Semua yang ada di Gratis, plus pelatih yang paham datamu. Coba gratis 7 hari.",
-        features: ["Semua yang ada di Gratis", "Chat dengan 6 karakter AI", "Rencana latihan AI", "Kartu Workout Aura", "Pengingat dan pesan kru", "Sinkronisasi & cadangan cloud"],
+        features: ["Semua yang ada di Gratis", "Chat dengan 6 karakter AI", "Pesan suara dan foto", "Pilih siapa yang melatihmu", "Rencana latihan AI", "Kartu Workout Aura", "Pengingat dan pesan kru", "Sinkronisasi & cadangan cloud"],
       },
     ],
     popular: "Paling lengkap",
@@ -313,6 +320,7 @@ const id: Dictionary = {
       { q: "Apa aku perlu akun?", a: "Tidak. Kamu bisa mencatat latihan tanpa akun. Akun hanya diperlukan untuk fitur AI dan sinkronisasi cloud." },
       { q: "Apa yang diketahui pelatih AI tentangku?", a: "Hanya yang kamu catat: latihan, rekor, data tubuh, dan targetmu. Itu dipakai untuk memberi saran yang cocok untukmu. Kami tidak pernah menjual datamu." },
       { q: "Siapa saja krunya?", a: "Enam karakter AI, masing-masing di chat sendiri: RepAI si pelatih, Chad, Maya, Kevin, Frank, dan Zara. RepAI menemanimu sejak hari pertama dan Chad terbuka setelah latihan pertamamu; latihan terus untuk mengumpulkan poin dan membuka yang lain. Mereka karakter AI, dan hubungannya sebatas pertemanan. Kalau ada pesan yang terasa tidak pantas, tekan dan tahan untuk melaporkannya." },
+      { q: "Bisakah aku mengirim pesan suara dan foto?", a: "Bisa, dengan Pelatih AI. Bicara saja, tidak perlu mengetik, sampai satu menit per pesan, atau kirim foto alat, makanan, atau gym-mu. Pelatih menjawab lewat teks dan bisa menampilkan animasi latihan atau grafik progresmu. Ada batas pemakaian wajar: sampai 20 pesan suara dan 10 foto per hari, lebih sedikit selama uji coba gratis. Rekaman diubah menjadi teks dan tidak pernah disimpan." },
       { q: "Bagaimana cara kerja daftar tunggu?", a: "Semua orang dapat nomor antrean. Bagikan tautanmu dan setiap teman yang bergabung menaikkanmu 5 posisi. Saat akses awal dibuka, kami mulai dari atas." },
     ],
   },

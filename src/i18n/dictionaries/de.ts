@@ -99,6 +99,8 @@ const de: Dictionary = {
   marquee: [
     "Sätze mit zwei Taps",
     "KI-Coach",
+    "Sprachnachrichten",
+    "Per Foto fragen",
     "Automatische Pläne",
     "Rekorderkennung",
     "Workout Aura",
@@ -127,7 +129,7 @@ const de: Dictionary = {
         titleA: "Frag, was du willst.",
         titleB: "Dein Coach kennt jede Wiederholung.",
         body: "Der RepAI Coach sieht deinen ganzen Verlauf, deine Rekorde und Körperdaten. Der Rat gilt also dir, nicht irgendeinem Durchschnittssportler. Plateaus, Technik, Ernährung, was heute dran ist.",
-        bullets: ["Kennt deine echten Zahlen", "Erkennt Plateaus früh", "Antwortet in deiner Sprache"],
+        bullets: ["Kennt deine echten Zahlen", "Erkennt Plateaus früh", "Antwortet in deiner Sprache", "Versteht Sprachnachrichten und Fotos"],
       },
       {
         key: "plan",
@@ -252,6 +254,8 @@ const de: Dictionary = {
     titleA: "Von Leuten, die selbst trainieren.",
     titleB: "Bereit für jede Einheit.",
     items: {
+      media: { title: "Sag es. Zeig es.", body: "Schick zwischen den Sätzen eine Sprachnachricht oder fotografiere ein Gerät oder dein Essen. Dein Coach antwortet mit Tipps, Übungsanimationen und Diagrammen deines Fortschritts." },
+      coachPick: { title: "Wähl deinen Coach", body: "Standardmäßig RepAI, jedes freigeschaltete Crewmitglied oder bei jedem Training ein Überraschungscoach." },
       progress: { title: "Fortschrittsdiagramme", body: "Maximalgewicht, Volumen und bester Satz für jede Übung, über jeden Zeitraum." },
       programs: { title: "Fertige Programme", body: "Vom Anfänger bis zum Profi, für Kraft, Masse, Fitness oder Fettabbau." },
       library: { title: "Animierte Übungen", body: "Demos und Muskelgruppen zu jeder Übung, dazu deine eigenen Übungen." },
@@ -270,6 +274,9 @@ const de: Dictionary = {
       { who: "Maya", text: "Schlecht geschlafen? Lass es heute ruhig angehen. Spazieren zählt auch. 🌿" },
     ],
     mock: {
+      voice: "80 kg für 8 geschafft. Mehr drauf?",
+      photoReply: "Latzug. Zieh zur oberen Brust und lass langsam zurück.",
+      random: "Zufall",
       measures: ["Brust", "Taille", "Bizeps", "Körperfett"],
       workouts: ["Push-Tag · 62 Sätze", "Beintag · 48 Sätze", "Pull-Tag · 55 Sätze"],
       programs: ["5×5", "PPL", "Ober-/Unterkörper", "Ganzkörper", "Hypertrophie", "Fettabbau"],
@@ -296,7 +303,7 @@ const de: Dictionary = {
         cadence: "/Monat",
         yearly: "oder $87.75/Jahr. 35 % sparen.",
         desc: "Alles aus Gratis, plus ein Coach, der deine Daten kennt. 7 Tage kostenlos testen.",
-        features: ["Alles aus Gratis", "Chat mit 6 KI-Charakteren", "KI-Trainingspläne", "Workout-Aura-Karten", "Erinnerungen und Crew-Nachrichten", "Cloud-Sync und Backup"],
+        features: ["Alles aus Gratis", "Chat mit 6 KI-Charakteren", "Sprachnachrichten und Fotos", "Such dir deinen Trainingscoach aus", "KI-Trainingspläne", "Workout-Aura-Karten", "Erinnerungen und Crew-Nachrichten", "Cloud-Sync und Backup"],
       },
     ],
     popular: "Am stärksten",
@@ -313,6 +320,7 @@ const de: Dictionary = {
       { q: "Brauche ich ein Konto?", a: "Nein. Trainings kannst du ohne Konto eintragen. Du brauchst es nur für KI-Funktionen und Cloud-Sync." },
       { q: "Was weiß der KI-Coach über mich?", a: "Nur, was du einträgst: Trainings, Rekorde, Körperdaten und dein Ziel. Damit gibt er dir passende Tipps. Wir verkaufen deine Daten niemals." },
       { q: "Wer ist in der Crew?", a: "Sechs KI-Charaktere, jeder in einem eigenen Chat: RepAI, der Coach, dazu Chad, Maya, Kevin, Frank und Zara. RepAI ist vom ersten Tag an dabei und Chad kommt nach deinem ersten Training dazu. Die anderen schaltest du mit Punkten frei, die du beim Training sammelst. Es sind KI-Charaktere und es bleibt rein freundschaftlich. Wenn dir eine Nachricht unpassend vorkommt, halte sie gedrückt, um sie zu melden." },
+      { q: "Kann ich Sprachnachrichten und Fotos schicken?", a: "Ja, mit dem KI-Coach. Sprich, statt zu tippen, bis zu einer Minute pro Nachricht, oder schick ein Foto von einem Gerät, einer Mahlzeit oder deinem Gym. Der Coach antwortet schriftlich und kann dir die Animation der Übung oder ein Diagramm deines Fortschritts zeigen. Es gelten Fair-Use-Limits: bis zu 20 Sprachnachrichten und 10 Fotos am Tag, in der Testphase weniger. Aufnahmen werden in Text umgewandelt und nie gespeichert." },
       { q: "Wie funktioniert die Warteliste?", a: "Jeder bekommt einen Platz. Teile deinen Link und jeder Freund, der mitmacht, bringt dich 5 Plätze nach vorn. Wenn der frühe Zugang öffnet, fangen wir oben an." },
     ],
   },

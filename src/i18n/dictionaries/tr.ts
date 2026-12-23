@@ -99,6 +99,8 @@ const tr: Dictionary = {
   marquee: [
     "İki dokunuşla set kaydı",
     "AI Koç",
+    "Sesli mesajlar",
+    "Fotoğrafla sor",
     "Otomatik planlar",
     "Rekor takibi",
     "Workout Aura",
@@ -127,7 +129,7 @@ const tr: Dictionary = {
         titleA: "İstediğini sor.",
         titleB: "Koçun her tekrarını biliyor.",
         body: "RepAI Koç tüm geçmişini, rekorlarını ve vücut bilgilerini görür. Yani tavsiye ortalama bir sporcuya değil, sana özel. Plato, form, beslenme, bugün ne çalışmalı.",
-        bullets: ["Gerçek rakamlarını bilir", "Platoları erken fark eder", "Senin dilinde yanıtlar"],
+        bullets: ["Gerçek rakamlarını bilir", "Platoları erken fark eder", "Senin dilinde yanıtlar", "Sesli mesaj ve fotoğraftan anlar"],
       },
       {
         key: "plan",
@@ -252,6 +254,8 @@ const tr: Dictionary = {
     titleA: "Ağırlık kaldıranlar yaptı.",
     titleB: "Her antrenmana hazır.",
     items: {
+      media: { title: "Söyle ya da göster.", body: "Setler arasında sesli mesaj gönder ya da bir aletin veya öğününün fotoğrafını çek. Koçun tavsiyelerle, egzersiz animasyonlarıyla ve kendi gelişim grafiklerinle yanıtlar." },
+      coachPick: { title: "Koçunu sen seç", body: "Varsayılan RepAI, kilidini açtığın herhangi bir karakter ya da her antrenmanda sürpriz bir koç." },
       progress: { title: "Gelişim grafikleri", body: "Her egzersiz için istediğin zaman aralığında maksimum ağırlık, hacim ve en iyi set." },
       programs: { title: "Hazır programlar", body: "Başlangıçtan ileri seviyeye; kuvvet, kas, genel kondisyon veya yağ yakımı için." },
       library: { title: "Animasyonlu egzersizler", body: "Her hareket için gösterim ve kas grupları, artı kendi özel egzersizlerin." },
@@ -270,6 +274,9 @@ const tr: Dictionary = {
       { who: "Maya", text: "Kötü bir gece miydi? Bugün kendini zorlama. Yürüyüş de sayılır. 🌿" },
     ],
     mock: {
+      voice: "80 kiloyla 8 yaptım. Artırayım mı?",
+      photoReply: "Lat pulldown. Göğsünün üstüne çek, yavaşça bırak.",
+      random: "Rastgele",
       measures: ["Göğüs", "Bel", "Biseps", "Vücut yağı"],
       workouts: ["İtiş Günü · 62 set", "Bacak Günü · 48 set", "Çekiş Günü · 55 set"],
       programs: ["5×5", "PPL", "Üst/Alt", "Tüm vücut", "Hipertrofi", "Yağ yakımı"],
@@ -296,7 +303,7 @@ const tr: Dictionary = {
         cadence: "/ay",
         yearly: "veya $87.75/yıl. %35 tasarruf.",
         desc: "Ücretsiz plandaki her şey ve verilerini tanıyan bir koç. 7 gün ücretsiz dene.",
-        features: ["Ücretsiz plandaki her şey", "6 AI karakterle sohbet", "AI antrenman planları", "Workout Aura kartları", "Hatırlatmalar ve ekip mesajları", "Bulut eşitleme ve yedek"],
+        features: ["Ücretsiz plandaki her şey", "6 AI karakterle sohbet", "Sesli mesajlar ve fotoğraflar", "Antrenman koçunu kendin seç", "AI antrenman planları", "Workout Aura kartları", "Hatırlatmalar ve ekip mesajları", "Bulut eşitleme ve yedek"],
       },
     ],
     popular: "En güçlü",
@@ -313,6 +320,7 @@ const tr: Dictionary = {
       { q: "Hesap açmam gerekiyor mu?", a: "Hayır. Hesap olmadan antrenman kaydedebilirsin. Hesap yalnızca AI özellikleri ve bulut eşitleme için gerekir." },
       { q: "AI koç hakkımda ne biliyor?", a: "Yalnızca kaydettiklerini: antrenmanlar, rekorlar, vücut bilgileri ve hedefin. Bunları sana uygun tavsiye vermek için kullanır. Verilerini asla satmayız." },
       { q: "Ekipte kimler var?", a: "Her biri kendi sohbetinde altı AI karakter: koç RepAI, Chad, Maya, Kevin, Frank ve Zara. RepAI ilk günden yanında, Chad ilk antrenmanından sonra açılır; diğerlerini antrenman yaparak kazandığın puanlarla açarsın. Hepsi AI karakter ve ilişki arkadaşlıktan ibaret. Bir mesaj sana yanlış gelirse basılı tutup bildirebilirsin." },
+      { q: "Sesli mesaj ve fotoğraf gönderebilir miyim?", a: "Evet, AI Koç ile. Yazmak yerine konuş (mesaj başına bir dakikaya kadar) ya da bir aletin, öğününün veya salonunun fotoğrafını gönder. Koç yazıyla yanıtlar, egzersizin animasyonunu veya gelişim grafiğini de gösterebilir. Adil kullanım sınırları vardır: günde en fazla 20 sesli mesaj ve 10 fotoğraf, ücretsiz denemede daha az. Kayıtlar yazıya çevrilir ve asla saklanmaz." },
       { q: "Bekleme listesi nasıl işliyor?", a: "Herkes sırada bir yer alır. Bağlantını paylaş, katılan her arkadaşın seni 5 sıra yukarı taşır. Erken erişim açılınca en baştan başlarız." },
     ],
   },

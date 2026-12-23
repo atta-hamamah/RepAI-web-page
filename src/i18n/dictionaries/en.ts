@@ -97,6 +97,8 @@ const en = {
   marquee: [
     "Two-tap set logging",
     "AI Coach",
+    "Voice messages",
+    "Ask with a photo",
     "Auto-built plans",
     "PR detection",
     "Workout Aura",
@@ -125,7 +127,7 @@ const en = {
         titleA: "Ask anything.",
         titleB: "Your coach has read every rep.",
         body: "RepAI Coach sees your full history, records and body stats, so the advice is about you, not an average lifter. Plateaus, form, food, what to train today.",
-        bullets: ["Knows your real numbers", "Spots plateaus early", "Answers in your language"],
+        bullets: ["Knows your real numbers", "Spots plateaus early", "Answers in your language", "Takes voice messages and photos"],
       },
       {
         key: "plan",
@@ -250,6 +252,8 @@ const en = {
     titleA: "Built by lifters.",
     titleB: "Packed for every session.",
     items: {
+      media: { title: "Talk to it. Show it.", body: "Send a voice message between sets, or snap a machine or a meal. Your coach answers with advice, exercise animations and charts of your own progress." },
+      coachPick: { title: "Pick who coaches you", body: "RepAI by default, any crew member you've unlocked, or a surprise coach every workout." },
       progress: { title: "Progress charts", body: "Max weight, volume and best set for every exercise, over any time range." },
       programs: { title: "Ready-made programs", body: "Beginner to advanced, for strength, size, general fitness or fat loss." },
       library: { title: "Animated exercise library", body: "Demos and muscle groups for every move, plus your own custom exercises." },
@@ -268,6 +272,9 @@ const en = {
       { who: "Maya", text: "Rough night? Take it easy today. A walk still counts. 🌿" },
     ],
     mock: {
+      voice: "Just did 80 for 8. Go up next set?",
+      photoReply: "Lat pulldown. Pull to your upper chest, slow on the way back.",
+      random: "Random",
       measures: ["Chest", "Waist", "Biceps", "Body fat"],
       workouts: ["Push Day · 62 sets", "Leg Day · 48 sets", "Pull Day · 55 sets"],
       programs: ["5×5", "PPL", "Upper/Lower", "Full body", "Hypertrophy", "Fat loss"],
@@ -294,7 +301,7 @@ const en = {
         cadence: "/month",
         yearly: "or $87.75/year. Save 35%.",
         desc: "Everything in Free, plus a coach that knows your data. Try it free for 7 days.",
-        features: ["Everything in Free", "Chat with 6 AI characters", "AI training plans", "Workout Aura cards", "Reminders and crew messages", "Cloud sync and backup"],
+        features: ["Everything in Free", "Chat with 6 AI characters", "Voice messages and photos", "Choose who coaches your workout", "AI training plans", "Workout Aura cards", "Reminders and crew messages", "Cloud sync and backup"],
       },
     ],
     popular: "Most powerful",
@@ -311,6 +318,7 @@ const en = {
       { q: "Do I need an account?", a: "No. You can log workouts without one. An account is only needed for AI features and cloud sync." },
       { q: "What does the AI coach know about me?", a: "Only what you log: workouts, records, body stats and your goal. It uses that to give advice that fits you. We never sell your data." },
       { q: "Who's in the crew?", a: "Six AI characters you can chat with, each in their own chat: RepAI the coach, Chad, Maya, Kevin, Frank and Zara. RepAI is with you from day one and Chad unlocks after your first workout; train to earn points and unlock the rest. They're AI characters, and they keep it friendly. If a message ever feels wrong, press and hold it to report it." },
+      { q: "Can I send voice messages and photos?", a: "Yes, with AI Coach. Talk instead of typing, for up to a minute per message, or send a photo of a machine, a meal or your gym. The coach answers in text and can show you the exercise's animation or a chart of your progress. Fair-use limits apply: up to 20 voice messages and 10 photos a day, fewer during the free trial. Recordings are turned into text and never stored." },
       { q: "How does the waitlist work?", a: "Everyone gets a spot in line. Share your link and every friend who joins moves you up 5 spots. When early access opens, we start from the top." },
     ],
   },

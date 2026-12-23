@@ -19,7 +19,7 @@ export const site = {
   convexSiteUrl: (process.env.NEXT_PUBLIC_CONVEX_SITE_URL ?? "").replace(/\/$/, ""),
   /** Hide the "join N lifters" counter until the list is at least this long. */
   minCountToShow: 100,
-  legalUpdated: "2026-12-19",
+  legalUpdated: "2026-12-23",
 };
 
 /** Only letters, digits, - and _, so a source tag is safe in URLs and reports. */

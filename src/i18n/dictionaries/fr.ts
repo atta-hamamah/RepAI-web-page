@@ -99,6 +99,8 @@ const fr: Dictionary = {
   marquee: [
     "Saisie en deux touches",
     "Coach IA",
+    "Messages vocaux",
+    "Demander en photo",
     "Programmes automatiques",
     "Détection de records",
     "Workout Aura",
@@ -127,7 +129,7 @@ const fr: Dictionary = {
         titleA: "Demandez n'importe quoi.",
         titleB: "Votre coach a lu chaque rep.",
         body: "Le coach RepAI voit tout votre historique, vos records et vos mensurations : ses conseils parlent de vous, pas d'un pratiquant moyen. Plateaux, technique, nutrition, séance du jour.",
-        bullets: ["Connaît vos vrais chiffres", "Repère les plateaux tôt", "Répond dans votre langue"],
+        bullets: ["Connaît vos vrais chiffres", "Repère les plateaux tôt", "Répond dans votre langue", "Comprend messages vocaux et photos"],
       },
       {
         key: "plan",
@@ -252,6 +254,8 @@ const fr: Dictionary = {
     titleA: "Pensé par des pratiquants.",
     titleB: "Prêt pour chaque séance.",
     items: {
+      media: { title: "Parlez-lui. Montrez-lui.", body: "Envoyez un message vocal entre deux séries, ou photographiez une machine ou un repas. Votre coach répond avec des conseils, des animations d'exercices et vos propres courbes." },
+      coachPick: { title: "Choisissez votre coach", body: "RepAI par défaut, un personnage que vous avez débloqué, ou un coach surprise à chaque séance." },
       progress: { title: "Courbes de progression", body: "Charge max, volume et meilleure série pour chaque exercice, sur toute période." },
       programs: { title: "Programmes prêts", body: "Du débutant à l'avancé : force, masse, forme ou perte de gras." },
       library: { title: "Bibliothèque animée", body: "Démos et groupes musculaires pour chaque exercice, plus vos exercices perso." },
@@ -270,6 +274,9 @@ const fr: Dictionary = {
       { who: "Maya", text: "Nuit difficile ? Vas-y doucement aujourd'hui. Une marche, ça compte aussi. 🌿" },
     ],
     mock: {
+      voice: "80 kg pour 8. J'augmente ?",
+      photoReply: "Tirage vertical. Tirez vers le haut de la poitrine, revenez lentement.",
+      random: "Au hasard",
       measures: ["Poitrine", "Taille", "Biceps", "Masse grasse"],
       workouts: ["Poussée · 62 séries", "Jambes · 48 séries", "Tirage · 55 séries"],
       programs: ["5×5", "PPL", "Haut/Bas", "Full body", "Hypertrophie", "Perte de gras"],
@@ -296,7 +303,7 @@ const fr: Dictionary = {
         cadence: "/mois",
         yearly: "ou 87,75 $/an, soit 35 % d'économie.",
         desc: "Tout le Gratuit, plus un coach qui connaît vos données. 7 jours d'essai gratuit.",
-        features: ["Tout le Gratuit", "Discuter avec 6 personnages IA", "Programmes IA", "Cartes Workout Aura", "Rappels et messages de la team", "Synchro et sauvegarde cloud"],
+        features: ["Tout le Gratuit", "Discuter avec 6 personnages IA", "Messages vocaux et photos", "Choix du coach de votre séance", "Programmes IA", "Cartes Workout Aura", "Rappels et messages de la team", "Synchro et sauvegarde cloud"],
       },
     ],
     popular: "Le plus complet",
@@ -313,6 +320,7 @@ const fr: Dictionary = {
       { q: "Faut-il un compte ?", a: "Non. Vous pouvez noter vos séances sans compte. Il n'en faut un que pour les fonctions IA et la synchro cloud." },
       { q: "Que sait le coach IA de moi ?", a: "Seulement ce que vous notez : séances, records, mensurations et objectif. Il s'en sert pour des conseils adaptés. Nous ne vendons jamais vos données." },
       { q: "Qui fait partie de la team ?", a: "Six personnages IA, chacun dans sa propre conversation : RepAI le coach, Chad, Maya, Kevin, Frank et Zara. RepAI est là dès le premier jour et Chad arrive après votre première séance ; les autres se débloquent avec les points gagnés en vous entraînant. Ce sont des personnages IA, et ils restent amicaux. Si un message vous semble déplacé, appuyez longuement dessus pour le signaler." },
+      { q: "Puis-je envoyer des messages vocaux et des photos ?", a: "Oui, avec le Coach IA. Parlez au lieu d'écrire, jusqu'à une minute par message, ou envoyez la photo d'une machine, d'un repas ou de votre salle. Le coach répond par écrit et peut vous montrer l'animation de l'exercice ou la courbe de vos progrès. Un usage raisonnable s'applique : jusqu'à 20 messages vocaux et 10 photos par jour, moins pendant l'essai gratuit. Les enregistrements sont convertis en texte et ne sont jamais conservés." },
       { q: "Comment marche la liste d'attente ?", a: "Chacun reçoit une place. Partagez votre lien : chaque ami inscrit vous fait gagner 5 places. À l'ouverture de l'accès anticipé, on commence par le haut." },
     ],
   },

@@ -54,6 +54,17 @@ export default async function PrivacyPage() {
           your time zone and language, so messages arrive at a sensible time.
         </li>
         <li>
+          <strong>Voice messages:</strong> if you record one for the AI, the recording is turned into text and then discarded: we never
+          store it, and the App deletes it from your phone. The text is kept like any other message. The App uses the microphone only while
+          you record.
+        </li>
+        <li>
+          <strong>Photos you send to the AI:</strong> only the photos you take or choose for a message. The App makes a smaller copy without
+          the original&rsquo;s metadata (such as where it was taken). Photos sent in a crew chat are stored with that chat, along with a
+          short AI-written description so the characters can refer back to them. Photos sent to the coach on the workout screen are not
+          stored on our servers.
+        </li>
+        <li>
           <strong>Reported messages:</strong> if you report a message from an AI character, we keep a copy of that message, linked to your
           account, so we can review it.
         </li>
@@ -102,8 +113,9 @@ export default async function PrivacyPage() {
       <p>
         When you use AI features, the message you write, recent messages from your crew chats and the parts of your training data needed to
         answer it (for example recent workouts, records, body stats and your goal) are sent to OpenAI to generate a reply. The same happens
-        when an AI character writes to you first. OpenAI processes this data on our behalf
-        under its API terms. AI output can be wrong; see our <a href={`/${locale}/terms`}>Terms of Service</a>.
+        when an AI character writes to you first. Voice recordings are sent to OpenAI to turn them into text, and photos are sent to OpenAI
+        to check that they are appropriate and to answer you. OpenAI processes this data on our behalf under its API terms. Please don&rsquo;t
+        send photos of other people without their permission. AI output can be wrong; see our <a href={`/${locale}/terms`}>Terms of Service</a>.
       </p>
 
       <h2>5. Service providers</h2>
@@ -113,7 +125,7 @@ export default async function PrivacyPage() {
           <strong>Convex</strong>: database and backend for accounts, sync and the waitlist (hosted in the EU).
         </li>
         <li>
-          <strong>OpenAI</strong>: AI coaching, plans and Workout Aura.
+          <strong>OpenAI</strong>: AI coaching, plans and Workout Aura, including voice messages and photos you send.
         </li>
         <li>
           <strong>Resend</strong>: delivery of sign-in codes and waitlist emails.
@@ -136,7 +148,8 @@ export default async function PrivacyPage() {
       <h2>6. How long we keep it</h2>
       <ul>
         <li>Account and training data: until you delete your account.</li>
-        <li>Crew chats: until you clear the chat in the App or delete your account.</li>
+        <li>Crew chats, including photos: until you clear the chat in the App or delete your account.</li>
+        <li>Voice recordings: not kept. They are discarded once they have been turned into text.</li>
         <li>Copies of messages you reported: until you delete your account.</li>
         <li>Waitlist data: until RepAI has launched and we no longer need it for launch communications, or until you ask us to remove it.</li>
         <li>Purchase records: as long as Google Play and RevenueCat require for accounting and legal purposes.</li>

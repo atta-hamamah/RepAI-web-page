@@ -45,6 +45,11 @@ export default async function PrivacyPage() {
           <strong>Profile details you choose to add:</strong> name, date of birth, gender, weight, height, body fat and fitness goal.
         </li>
         <li>
+          <strong>Training preferences you choose to add:</strong> your experience, training days, session length, equipment, and any
+          injuries or limitations you write down, so the AI can plan around them. Injuries are health information: only add what you want
+          the AI to know. You can change or remove it at any time.
+        </li>
+        <li>
           <strong>Training data:</strong> workouts, exercises, sets (weight, reps, RPE), notes, energy ratings, personal records, body
           measurements, custom exercises and training plans.
         </li>
@@ -89,7 +94,8 @@ export default async function PrivacyPage() {
       <h3>Purchases</h3>
       <p>
         Purchases and subscriptions are processed by Google Play. We never see your card or payment details. Our purchase provider,
-        RevenueCat, receives an app user ID and your purchase status so the App knows which features to unlock.
+        RevenueCat, receives an app user ID, your purchase history and status, and basic device and app information, so the App knows which
+        features to unlock. It may work out your country from your IP address. This also applies if you use the App without an account.
       </p>
       <h3>This website and the waitlist</h3>
       <p>
@@ -112,7 +118,7 @@ export default async function PrivacyPage() {
       <h2>4. AI processing</h2>
       <p>
         When you use AI features, the message you write, recent messages from your crew chats and the parts of your training data needed to
-        answer it (for example recent workouts, records, body stats and your goal) are sent to OpenAI to generate a reply. The same happens
+        answer it (for example recent workouts, records, body stats, your goal and any injuries you noted) are sent to OpenAI to generate a reply. The same happens
         when an AI character writes to you first. Voice recordings are sent to OpenAI to turn them into text, and photos are sent to OpenAI
         to check that they are appropriate and to answer you. OpenAI processes this data on our behalf under its API terms. Please don&rsquo;t
         send photos of other people without their permission. AI output can be wrong; see our <a href={`/${locale}/terms`}>Terms of Service</a>.
@@ -150,6 +156,10 @@ export default async function PrivacyPage() {
         <li>Account and training data: until you delete your account.</li>
         <li>Crew chats, including photos: until you clear the chat in the App or delete your account.</li>
         <li>Voice recordings: not kept. They are discarded once they have been turned into text.</li>
+        <li>
+          Messages and photos sent to OpenAI for an answer: OpenAI may keep them for up to 30 days to check for abuse, or longer if the law
+          requires it or a photo is flagged as illegal. It does not use them to train its models.
+        </li>
         <li>Copies of messages you reported: until you delete your account.</li>
         <li>Waitlist data: until RepAI has launched and we no longer need it for launch communications, or until you ask us to remove it.</li>
         <li>Purchase records: as long as Google Play and RevenueCat require for accounting and legal purposes.</li>

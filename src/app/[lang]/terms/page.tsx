@@ -35,6 +35,11 @@ export default async function TermsPage() {
         &ldquo;roast&rdquo; personas are meant as humour.
       </p>
       <p>
+        You can also send the AI voice messages and photos. It can mishear a recording or misread a photo, for example of a machine, a meal
+        or your form, so check anything important yourself. Don&rsquo;t use photos to get an injury or a medical condition assessed. AI
+        features, including voice messages and photos, have daily limits, which we may change.
+      </p>
+      <p>
         The crew members are AI characters, not real people, and the stories they tell about each other are fiction. If one of their messages
         is offensive, harmful or wrong, press and hold it in the App and choose &ldquo;Report message&rdquo;. We review reports and use them to
         improve the characters.
@@ -64,7 +69,7 @@ export default async function TermsPage() {
 
       <h2>5. Your content</h2>
       <p>
-        You own the workouts, notes and other data you add. You give us permission to store and process it only to provide and improve
+        You own the workouts, notes, messages, voice recordings, photos and other data you add. You give us permission to store and process it only to provide and improve
         RepAI, as described in our <a href={`/${locale}/privacy`}>Privacy Policy</a>. If you share a Workout Aura card or other content
         outside the App, you are responsible for that sharing.
       </p>
@@ -73,6 +78,10 @@ export default async function TermsPage() {
       <p>Don&rsquo;t misuse RepAI. In particular, don&rsquo;t:</p>
       <ul>
         <li>try to access other users&rsquo; data or interfere with the service;</li>
+        <li>
+          send photos or messages that are sexual, violent, hateful or illegal, or photos or recordings of other people without their
+          permission. We check photos automatically and may refuse them;
+        </li>
         <li>abuse AI features, for example by automating requests or trying to get around usage limits;</li>
         <li>use the App or the waitlist to spam people or create fake referrals;</li>
         <li>copy, reverse engineer or resell the App, except where the law allows it.</li>

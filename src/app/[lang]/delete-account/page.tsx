@@ -45,9 +45,9 @@ export default async function DeleteAccountPage() {
       <h2>What is deleted</h2>
       <ul>
         <li>Your account and sign-in email address.</li>
-        <li>Your profile: name, date of birth, gender, weight, height, body fat and goal.</li>
+        <li>Your profile: name, date of birth, gender, weight, height, body fat, goal and training preferences, including any injuries you noted.</li>
         <li>All cloud data: workouts, exercises, sets, notes, personal records, body measurements, custom exercises and training plans.</li>
-        <li>Your chats with the AI characters, your crew settings and points, and copies of any messages you reported.</li>
+        <li>Your chats with the AI characters, including photos you sent, your crew settings and points, and copies of any messages you reported.</li>
         <li>Coach reminder settings, push tokens and AI usage records.</li>
         <li>Workout data stored on the device you delete from.</li>
       </ul>
